@@ -1,0 +1,21 @@
+﻿Configuration,Avg. AP,Macro-F1,Spatial IoU,ΔAvg. AP
+Full proposed model,90.88,94.80,78.10,-
+Without audio branch,82.36,90.48,76.84,-8.52
+Without visual branch,77.14,87.82,52.36,-13.74
+Without cross-modal interaction,85.72,92.34,75.93,-5.16
+Full architecture with cross-modal interaction replaced by direct concatenation,86.27,91.82,76.41,-4.61
+Without modality head,88.74,90.07,77.62,-2.14
+Without spatial head,89.31,94.11,-,-1.57
+Without modality-specific features,87.42,92.28,75.18,-3.46
+Alternative loss weighting,89.58,93.87,77.24,-1.30
+Dedicated ablations of the proposed components,,,,
+"Without temporal differencing (ρ=κ=0, no |Δ Z_v-Δ Z_a|)",87.21,93.02,76.88,-3.67
+Without temporal-change enhancement of Z_u only (ρ=0),89.12,94.05,77.61,-1.76
+Without change-attention term only (κ=0),88.64,93.71,77.42,-2.24
+Unidirectional: visual-to-audio only (C_va),87.95,93.18,77.35,-2.93
+Unidirectional: audio-to-visual only (C_av),88.37,93.46,77.03,-2.51
+Fusion without visual input U_v,88.31,93.12,76.02,-2.57
+Fusion without audio input U_a,89.46,93.35,77.73,-1.42
+Fusion without |U_v-U_a|,89.03,93.12,77.71,-1.85
+Fusion without U_v U_a,89.64,94.02,77.80,-1.24
+Fusion without |Δ Z_v-Δ Z_a|,89.27,94.21,77.89,-1.61

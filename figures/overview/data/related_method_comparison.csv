@@ -1,0 +1,11 @@
+﻿Method Family,Method,Dataset,Primary Result,Additional Result
+Temporal Localization,CLFormer,LAV-DF,"AP@0.50/0.75/0.95: 99.33/97.43/70.07; Avg. AP =88.94, Avg. AR =96.85",CHAV-DF→LAV-DF: AP@0.50 =57.68
+,ERF-BA-TFD+ (published),LAV-DF / DDL-AV,AP@0.50/0.75/0.95: 96.30/84.98/4.46,DDL-AV training: AP@0.50/0.75/0.95 =52.28/38.84/5.14
+,CCFormer,LAV-DF,AP@0.50/0.75/0.95: 96.30/84.96/46.82; Avg. AP =76.03,Avg. AR =90.11; inference =23.4 ms/video
+Audio-Visual Detection,AVSFF,LAV-DF,"Accuracy =97.86, F1 =97.60",FakeAVCeleb accuracy =99.73; AV-Deepfake1M =97.60
+,Local-Global + Diffusion,LAV-DF,"Accuracy =98.12, F1 =98.21",FakeAVCeleb accuracy =99.87; AV-Deepfake1M =98.25
+,AVTENet_ff,FakeAVCeleb,Testset-I: Accuracy/F1 =96/96,Testset-II: Accuracy/F1 =99/99
+,CMALDD-PTAF,FakeAVCeleb,"Accuracy =98.90, AUC =99.60",AUC improvement =0.57 pp over NPVForensics
+Structured / Cross-Domain,AMID,FakeAVCeleb,Binary accuracy =96.40; four-class accuracy =87.65,"Models temporal, spatial and semantic audio-visual interactions"
+,AVSCNet,FakeAVCeleb,AUC =98.30,"Cross-dataset AUC: DeepfakeTIMIT =99.11, LAV-DF =86.97, MAVOS-DD =67.23"
+Proposed,Proposed framework,LAV-DF,"AP@0.50/0.75/0.95: 99.41/97.86/75.36; Avg. AP =90.88, Avg. AR =97.21","Modality Acc. =94.76, Macro-F1 =94.80; IoU =78.10, Dice =87.70; Boundary error =0.082 s"

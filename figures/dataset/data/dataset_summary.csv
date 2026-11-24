@@ -1,0 +1,9 @@
+﻿Dataset / Variable,Total / Mean,Probed / Std.,Valid / Median,Q1,Q3,Range / Mean Dur.
+LAV-DF,"136,304","1,440","1,440",-,-,8.66 s
+FakeAVCeleb,"21,560",480,480,-,-,5.91 s
+FaceForensics++,"7,000",840,840,-,-,19.62 s
+Video duration (s),8.657,3.926,7.424,5.440,11.072,3.264-19.968
+Manipulated duration (s),0.742,0.400,0.694,0.464,0.904,0.164-3.098
+Frame rate (fps),25,0,25,25,25,25-25
+Width (pixels),224,0,224,224,224,224-224
+Height (pixels),224,0,224,224,224,224-224

@@ -1,0 +1,11 @@
+﻿Performance by Manipulation Duration,,,,
+Duration Group,Eval. Inst.,AP@0.50,Avg. AP,Boundary Error (s)
+Short (<0.50 s),28992,99.07,84.41,0.116
+Medium (0.50-1.00 s),62818,99.50,93.21,0.072
+Long (>1.00 s),22443,99.71,94.53,0.054
+Boundary Error by Manipulation Type,,,,
+Manipulation Type,Start Error (s),,End Error (s),Mean Error (s)
+Audio-only,0.089,,0.095,0.092
+Visual-only,0.069,,0.075,0.072
+Audio-Visual,0.079,,0.085,0.082
+Overall,0.079,,0.085,0.082

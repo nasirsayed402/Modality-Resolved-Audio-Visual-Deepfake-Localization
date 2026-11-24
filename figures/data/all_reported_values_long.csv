@@ -1,0 +1,1076 @@
+﻿table_no,label,row,row_label,column,value
+T01,literature_capability_comparison,1,D^2Fusion,Method,D^2Fusion
+T01,literature_capability_comparison,1,D^2Fusion,Audio,no
+T01,literature_capability_comparison,1,D^2Fusion,Visual,yes
+T01,literature_capability_comparison,1,D^2Fusion,Temp. Loc.,no
+T01,literature_capability_comparison,1,D^2Fusion,Spatial Loc.,no
+T01,literature_capability_comparison,1,D^2Fusion,Modality ID,no
+T01,literature_capability_comparison,1,D^2Fusion,Main Output,Dual-domain detection
+T01,literature_capability_comparison,1,D^2Fusion,Key Limitation,"No temporal, spatial or modality localization."
+T01,literature_capability_comparison,2,Multi-Definition,Method,Multi-Definition
+T01,literature_capability_comparison,2,Multi-Definition,Audio,no
+T01,literature_capability_comparison,2,Multi-Definition,Visual,yes
+T01,literature_capability_comparison,2,Multi-Definition,Temp. Loc.,no
+T01,literature_capability_comparison,2,Multi-Definition,Spatial Loc.,no
+T01,literature_capability_comparison,2,Multi-Definition,Modality ID,no
+T01,literature_capability_comparison,2,Multi-Definition,Main Output,Cross-definition detection
+T01,literature_capability_comparison,2,Multi-Definition,Key Limitation,Limited to global classification.
+T01,literature_capability_comparison,3,TTNet,Method,TTNet
+T01,literature_capability_comparison,3,TTNet,Audio,no
+T01,literature_capability_comparison,3,TTNet,Visual,yes
+T01,literature_capability_comparison,3,TTNet,Temp. Loc.,no
+T01,literature_capability_comparison,3,TTNet,Spatial Loc.,no
+T01,literature_capability_comparison,3,TTNet,Modality ID,no
+T01,literature_capability_comparison,3,TTNet,Main Output,Landmark-guided detection
+T01,literature_capability_comparison,3,TTNet,Key Limitation,No temporal or spatial localization.
+T01,literature_capability_comparison,4,TDSCL,Method,TDSCL
+T01,literature_capability_comparison,4,TDSCL,Audio,no
+T01,literature_capability_comparison,4,TDSCL,Visual,yes
+T01,literature_capability_comparison,4,TDSCL,Temp. Loc.,partial
+T01,literature_capability_comparison,4,TDSCL,Spatial Loc.,no
+T01,literature_capability_comparison,4,TDSCL,Modality ID,no
+T01,literature_capability_comparison,4,TDSCL,Main Output,Temporal video detection
+T01,literature_capability_comparison,4,TDSCL,Key Limitation,No explicit interval localization.
+T01,literature_capability_comparison,5,3DAD,Method,3DAD
+T01,literature_capability_comparison,5,3DAD,Audio,no
+T01,literature_capability_comparison,5,3DAD,Visual,yes
+T01,literature_capability_comparison,5,3DAD,Temp. Loc.,partial
+T01,literature_capability_comparison,5,3DAD,Spatial Loc.,no
+T01,literature_capability_comparison,5,3DAD,Modality ID,no
+T01,literature_capability_comparison,5,3DAD,Main Output,3D spatio-temporal detection
+T01,literature_capability_comparison,5,3DAD,Key Limitation,No event or pixel-level localization.
+T01,literature_capability_comparison,6,FRSTNet,Method,FRSTNet
+T01,literature_capability_comparison,6,FRSTNet,Audio,no
+T01,literature_capability_comparison,6,FRSTNet,Visual,yes
+T01,literature_capability_comparison,6,FRSTNet,Temp. Loc.,partial
+T01,literature_capability_comparison,6,FRSTNet,Spatial Loc.,no
+T01,literature_capability_comparison,6,FRSTNet,Modality ID,no
+T01,literature_capability_comparison,6,FRSTNet,Main Output,Robust temporal detection
+T01,literature_capability_comparison,6,FRSTNet,Key Limitation,No explicit boundary estimation.
+T01,literature_capability_comparison,7,DeepfakeCLIP,Method,DeepfakeCLIP
+T01,literature_capability_comparison,7,DeepfakeCLIP,Audio,no
+T01,literature_capability_comparison,7,DeepfakeCLIP,Visual,yes
+T01,literature_capability_comparison,7,DeepfakeCLIP,Temp. Loc.,no
+T01,literature_capability_comparison,7,DeepfakeCLIP,Spatial Loc.,no
+T01,literature_capability_comparison,7,DeepfakeCLIP,Modality ID,no
+T01,literature_capability_comparison,7,DeepfakeCLIP,Main Output,Vision-language detection
+T01,literature_capability_comparison,7,DeepfakeCLIP,Key Limitation,No audio or localization output.
+T01,literature_capability_comparison,8,ART-AVDF,Method,ART-AVDF
+T01,literature_capability_comparison,8,ART-AVDF,Audio,yes
+T01,literature_capability_comparison,8,ART-AVDF,Visual,yes
+T01,literature_capability_comparison,8,ART-AVDF,Temp. Loc.,no
+T01,literature_capability_comparison,8,ART-AVDF,Spatial Loc.,no
+T01,literature_capability_comparison,8,ART-AVDF,Modality ID,partial
+T01,literature_capability_comparison,8,ART-AVDF,Main Output,Articulatory A/V detection
+T01,literature_capability_comparison,8,ART-AVDF,Key Limitation,No temporal or spatial localization.
+T01,literature_capability_comparison,9,AVTENet,Method,AVTENet
+T01,literature_capability_comparison,9,AVTENet,Audio,yes
+T01,literature_capability_comparison,9,AVTENet,Visual,yes
+T01,literature_capability_comparison,9,AVTENet,Temp. Loc.,no
+T01,literature_capability_comparison,9,AVTENet,Spatial Loc.,no
+T01,literature_capability_comparison,9,AVTENet,Modality ID,partial
+T01,literature_capability_comparison,9,AVTENet,Main Output,Transformer A/V detection
+T01,literature_capability_comparison,9,AVTENet,Key Limitation,Video-level prediction only.
+T01,literature_capability_comparison,10,AV-Lip-Sync+,Method,AV-Lip-Sync+
+T01,literature_capability_comparison,10,AV-Lip-Sync+,Audio,yes
+T01,literature_capability_comparison,10,AV-Lip-Sync+,Visual,yes
+T01,literature_capability_comparison,10,AV-Lip-Sync+,Temp. Loc.,partial
+T01,literature_capability_comparison,10,AV-Lip-Sync+,Spatial Loc.,no
+T01,literature_capability_comparison,10,AV-Lip-Sync+,Modality ID,partial
+T01,literature_capability_comparison,10,AV-Lip-Sync+,Main Output,A/V synchronization detection
+T01,literature_capability_comparison,10,AV-Lip-Sync+,Key Limitation,No explicit boundaries or masks.
+T01,literature_capability_comparison,11,CMALDD-PTAF,Method,CMALDD-PTAF
+T01,literature_capability_comparison,11,CMALDD-PTAF,Audio,yes
+T01,literature_capability_comparison,11,CMALDD-PTAF,Visual,yes
+T01,literature_capability_comparison,11,CMALDD-PTAF,Temp. Loc.,no
+T01,literature_capability_comparison,11,CMALDD-PTAF,Spatial Loc.,no
+T01,literature_capability_comparison,11,CMALDD-PTAF,Modality ID,partial
+T01,literature_capability_comparison,11,CMALDD-PTAF,Main Output,Cross-modal detection
+T01,literature_capability_comparison,11,CMALDD-PTAF,Key Limitation,No fine-grained localization.
+T01,literature_capability_comparison,12,AMID,Method,AMID
+T01,literature_capability_comparison,12,AMID,Audio,yes
+T01,literature_capability_comparison,12,AMID,Visual,yes
+T01,literature_capability_comparison,12,AMID,Temp. Loc.,partial
+T01,literature_capability_comparison,12,AMID,Spatial Loc.,partial
+T01,literature_capability_comparison,12,AMID,Modality ID,partial
+T01,literature_capability_comparison,12,AMID,Main Output,Multi-dimensional A/V detection
+T01,literature_capability_comparison,12,AMID,Key Limitation,No precise boundaries or masks.
+T01,literature_capability_comparison,13,AVSCNet,Method,AVSCNet
+T01,literature_capability_comparison,13,AVSCNet,Audio,yes
+T01,literature_capability_comparison,13,AVSCNet,Visual,yes
+T01,literature_capability_comparison,13,AVSCNet,Temp. Loc.,partial
+T01,literature_capability_comparison,13,AVSCNet,Spatial Loc.,no
+T01,literature_capability_comparison,13,AVSCNet,Modality ID,partial
+T01,literature_capability_comparison,13,AVSCNet,Main Output,Synchronization-based detection
+T01,literature_capability_comparison,13,AVSCNet,Key Limitation,No explicit temporal or spatial localization.
+T01,literature_capability_comparison,14,Pred. Inter-Modal,Method,Pred. Inter-Modal
+T01,literature_capability_comparison,14,Pred. Inter-Modal,Audio,yes
+T01,literature_capability_comparison,14,Pred. Inter-Modal,Visual,yes
+T01,literature_capability_comparison,14,Pred. Inter-Modal,Temp. Loc.,partial
+T01,literature_capability_comparison,14,Pred. Inter-Modal,Spatial Loc.,no
+T01,literature_capability_comparison,14,Pred. Inter-Modal,Modality ID,partial
+T01,literature_capability_comparison,14,Pred. Inter-Modal,Main Output,Asynchrony-robust detection
+T01,literature_capability_comparison,14,Pred. Inter-Modal,Key Limitation,Detection-oriented only.
+T01,literature_capability_comparison,15,AV-TFD,Method,AV-TFD
+T01,literature_capability_comparison,15,AV-TFD,Audio,yes
+T01,literature_capability_comparison,15,AV-TFD,Visual,yes
+T01,literature_capability_comparison,15,AV-TFD,Temp. Loc.,yes
+T01,literature_capability_comparison,15,AV-TFD,Spatial Loc.,no
+T01,literature_capability_comparison,15,AV-TFD,Modality ID,partial
+T01,literature_capability_comparison,15,AV-TFD,Main Output,Temporal forgery localization
+T01,literature_capability_comparison,15,AV-TFD,Key Limitation,No dense masks or explicit modality ID.
+T01,literature_capability_comparison,16,CLFormer,Method,CLFormer
+T01,literature_capability_comparison,16,CLFormer,Audio,yes
+T01,literature_capability_comparison,16,CLFormer,Visual,yes
+T01,literature_capability_comparison,16,CLFormer,Temp. Loc.,yes
+T01,literature_capability_comparison,16,CLFormer,Spatial Loc.,no
+T01,literature_capability_comparison,16,CLFormer,Modality ID,no
+T01,literature_capability_comparison,16,CLFormer,Main Output,Cross-lingual temporal localization
+T01,literature_capability_comparison,16,CLFormer,Key Limitation,No spatial masks or modality ID.
+T01,literature_capability_comparison,17,CoDL,Method,CoDL
+T01,literature_capability_comparison,17,CoDL,Audio,no
+T01,literature_capability_comparison,17,CoDL,Visual,yes
+T01,literature_capability_comparison,17,CoDL,Temp. Loc.,yes
+T01,literature_capability_comparison,17,CoDL,Spatial Loc.,no
+T01,literature_capability_comparison,17,CoDL,Modality ID,no
+T01,literature_capability_comparison,17,CoDL,Main Output,Frame-level localization
+T01,literature_capability_comparison,17,CoDL,Key Limitation,No audio or pixel-level masks.
+T01,literature_capability_comparison,18,MLPN,Method,MLPN
+T01,literature_capability_comparison,18,MLPN,Audio,no
+T01,literature_capability_comparison,18,MLPN,Visual,yes
+T01,literature_capability_comparison,18,MLPN,Temp. Loc.,no
+T01,literature_capability_comparison,18,MLPN,Spatial Loc.,yes
+T01,literature_capability_comparison,18,MLPN,Modality ID,no
+T01,literature_capability_comparison,18,MLPN,Main Output,Spatial mask localization
+T01,literature_capability_comparison,18,MLPN,Key Limitation,No audio or temporal localization.
+T01,literature_capability_comparison,19,TCSN,Method,TCSN
+T01,literature_capability_comparison,19,TCSN,Audio,no
+T01,literature_capability_comparison,19,TCSN,Visual,yes
+T01,literature_capability_comparison,19,TCSN,Temp. Loc.,no
+T01,literature_capability_comparison,19,TCSN,Spatial Loc.,yes
+T01,literature_capability_comparison,19,TCSN,Modality ID,no
+T01,literature_capability_comparison,19,TCSN,Main Output,Face-forgery localization
+T01,literature_capability_comparison,19,TCSN,Key Limitation,No audio or temporal events.
+T01,literature_capability_comparison,20,MSCCNet,Method,MSCCNet
+T01,literature_capability_comparison,20,MSCCNet,Audio,no
+T01,literature_capability_comparison,20,MSCCNet,Visual,yes
+T01,literature_capability_comparison,20,MSCCNet,Temp. Loc.,no
+T01,literature_capability_comparison,20,MSCCNet,Spatial Loc.,yes
+T01,literature_capability_comparison,20,MSCCNet,Modality ID,no
+T01,literature_capability_comparison,20,MSCCNet,Main Output,Pixel-level localization
+T01,literature_capability_comparison,20,MSCCNet,Key Limitation,No audio or temporal association.
+T01,literature_capability_comparison,21,Proposed framework,Method,Proposed framework
+T01,literature_capability_comparison,21,Proposed framework,Audio,yes
+T01,literature_capability_comparison,21,Proposed framework,Visual,yes
+T01,literature_capability_comparison,21,Proposed framework,Temp. Loc.,yes
+T01,literature_capability_comparison,21,Proposed framework,Spatial Loc.,yes
+T01,literature_capability_comparison,21,Proposed framework,Modality ID,yes
+T01,literature_capability_comparison,21,Proposed framework,Main Output,"Temporal, modality and spatial localization"
+T01,literature_capability_comparison,21,Proposed framework,Key Limitation,Unified fine-grained forensic analysis.
+T02,implementationtraining_config,1,Visual and Audio Preprocessing,Parameter,Visual and Audio Preprocessing
+T02,implementationtraining_config,2,Target frame rate,Parameter,Target frame rate
+T02,implementationtraining_config,2,Target frame rate,Value,25 fps
+T02,implementationtraining_config,2,Target frame rate,Parameter,Input frame resolution
+T02,implementationtraining_config,2,Target frame rate,Value,256no256
+T02,implementationtraining_config,3,Frames per temporal window,Parameter,Frames per temporal window
+T02,implementationtraining_config,3,Frames per temporal window,Value,64
+T02,implementationtraining_config,3,Frames per temporal window,Parameter,Temporal window duration
+T02,implementationtraining_config,3,Frames per temporal window,Value,2.56 s
+T02,implementationtraining_config,4,Face detector,Parameter,Face detector
+T02,implementationtraining_config,4,Face detector,Value,RetinaFace
+T02,implementationtraining_config,4,Face detector,Parameter,Face tracker
+T02,implementationtraining_config,4,Face detector,Value,ByteTrack
+T02,implementationtraining_config,5,Face expansion ratio,Parameter,Face expansion ratio
+T02,implementationtraining_config,5,Face expansion ratio,Value,1.3
+T02,implementationtraining_config,5,Face expansion ratio,Parameter,Visual normalization
+T02,implementationtraining_config,5,Face expansion ratio,Value,ImageNet mean/std
+T02,implementationtraining_config,6,Audio sampling rate,Parameter,Audio sampling rate
+T02,implementationtraining_config,6,Audio sampling rate,Value,16000 Hz
+T02,implementationtraining_config,6,Audio sampling rate,Parameter,Number of Mel bins
+T02,implementationtraining_config,6,Audio sampling rate,Value,80
+T02,implementationtraining_config,7,STFT window length,Parameter,STFT window length
+T02,implementationtraining_config,7,STFT window length,Value,400 samples
+T02,implementationtraining_config,7,STFT window length,Parameter,STFT hop length
+T02,implementationtraining_config,7,STFT window length,Value,160 samples
+T02,implementationtraining_config,8,Audio normalization,Parameter,Audio normalization
+T02,implementationtraining_config,8,Audio normalization,Value,"Zero-mean, unit-variance"
+T02,implementationtraining_config,9,Model Architecture,Parameter,Model Architecture
+T02,implementationtraining_config,10,Visual backbone,Parameter,Visual backbone
+T02,implementationtraining_config,10,Visual backbone,Value,Swin-T
+T02,implementationtraining_config,10,Visual backbone,Parameter,Audio backbone
+T02,implementationtraining_config,10,Visual backbone,Value,AST
+T02,implementationtraining_config,11,Embedding dimension,Parameter,Embedding dimension
+T02,implementationtraining_config,11,Embedding dimension,Value,512
+T02,implementationtraining_config,11,Embedding dimension,Parameter,Cross-modal layers
+T02,implementationtraining_config,11,Embedding dimension,Value,4
+T02,implementationtraining_config,12,Attention heads,Parameter,Attention heads
+T02,implementationtraining_config,12,Attention heads,Value,8
+T02,implementationtraining_config,12,Attention heads,Parameter,Dropout probability
+T02,implementationtraining_config,12,Attention heads,Value,0.1
+T02,implementationtraining_config,13,Training and Optimization,Parameter,Training and Optimization
+T02,implementationtraining_config,14,Optimizer,Parameter,Optimizer
+T02,implementationtraining_config,14,Optimizer,Value,AdamW (Adam with decoupled weight decay)
+T02,implementationtraining_config,14,Optimizer,Parameter,Initial learning rate
+T02,implementationtraining_config,14,Optimizer,Value,1no10^-4
+T02,implementationtraining_config,15,Weight decay,Parameter,Weight decay
+T02,implementationtraining_config,15,Weight decay,Value,1no10^-4
+T02,implementationtraining_config,15,Weight decay,Parameter,Batch size
+T02,implementationtraining_config,15,Weight decay,Value,16
+T02,implementationtraining_config,16,Maximum epochs,Parameter,Maximum epochs
+T02,implementationtraining_config,16,Maximum epochs,Value,50
+T02,implementationtraining_config,16,Maximum epochs,Parameter,Early-stopping patience
+T02,implementationtraining_config,16,Maximum epochs,Value,7 epochs
+T02,implementationtraining_config,17,Learning-rate scheduler,Parameter,Learning-rate scheduler
+T02,implementationtraining_config,17,Learning-rate scheduler,Value,Cosine annealing
+T02,implementationtraining_config,17,Learning-rate scheduler,Parameter,Gradient clipping
+T02,implementationtraining_config,17,Learning-rate scheduler,Value,1.0
+T02,implementationtraining_config,18,α,Parameter,α
+T02,implementationtraining_config,18,α,Value,1.0
+T02,implementationtraining_config,18,α,Parameter,β
+T02,implementationtraining_config,18,α,Value,1.0
+T02,implementationtraining_config,19,γ,Parameter,γ
+T02,implementationtraining_config,19,γ,Value,1.0
+T02,implementationtraining_config,19,γ,Parameter,Random seeds
+T02,implementationtraining_config,19,γ,Value,"42,123,3407,2024,2026"
+T03,evaluation_protocol,1,Temporal localization,Evaluation,Temporal localization
+T03,evaluation_protocol,1,Temporal localization,Metrics / Procedure,"Average AP, AP@tIoU, Average AR, boundary error"
+T03,evaluation_protocol,1,Temporal localization,Data,Primary test set
+T03,evaluation_protocol,2,Modality identification,Evaluation,Modality identification
+T03,evaluation_protocol,2,Modality identification,Metrics / Procedure,"Precision, recall, Macro-F1"
+T03,evaluation_protocol,2,Modality identification,Data,Primary test set
+T03,evaluation_protocol,3,Spatial localization,Evaluation,Spatial localization
+T03,evaluation_protocol,3,Spatial localization,Metrics / Procedure,"IoU, Dice"
+T03,evaluation_protocol,3,Spatial localization,Data,Primary test set (proxy masks); FF++ test split (exact masks)
+T03,evaluation_protocol,4,Spatial (annotated),Evaluation,Spatial (annotated)
+T03,evaluation_protocol,4,Spatial (annotated),Metrics / Procedure,"IoU, Dice vs. manual masks; inter-annotator agreement"
+T03,evaluation_protocol,4,Spatial (annotated),Data,Annotated test frames
+T03,evaluation_protocol,5,End-to-end tuple,Evaluation,End-to-end tuple
+T03,evaluation_protocol,5,End-to-end tuple,Metrics / Procedure,"Tuple-AP, video-level tuple accuracy (Eq. )"
+T03,evaluation_protocol,5,End-to-end tuple,Data,Primary test set
+T03,evaluation_protocol,6,Ablation,Evaluation,Ablation
+T03,evaluation_protocol,6,Ablation,Metrics / Procedure,Metric difference
+T03,evaluation_protocol,6,Ablation,Data,Validation/test set
+T03,evaluation_protocol,7,Robustness,Evaluation,Robustness
+T03,evaluation_protocol,7,Robustness,Metrics / Procedure,Relative performance degradation
+T03,evaluation_protocol,7,Robustness,Data,Perturbed samples
+T03,evaluation_protocol,8,Cross-dataset,Evaluation,Cross-dataset
+T03,evaluation_protocol,8,Cross-dataset,Metrics / Procedure,Compatible task metrics
+T03,evaluation_protocol,8,Cross-dataset,Data,External datasets
+T03,evaluation_protocol,9,Statistics,Evaluation,Statistics
+T03,evaluation_protocol,9,Statistics,Metrics / Procedure,"Mean, SD, 95% CI, significance test"
+T03,evaluation_protocol,9,Statistics,Data,Multiple seeds
+T03,evaluation_protocol,10,Efficiency,Evaluation,Efficiency
+T03,evaluation_protocol,10,Efficiency,Metrics / Procedure,"Parameters, FLOPs, memory, latency"
+T03,evaluation_protocol,10,Efficiency,Data,Fixed hardware
+T04,dataset_characteristics,1,LAV-DF,Dataset / Variable,LAV-DF
+T04,dataset_characteristics,1,LAV-DF,Total / Mean,"136,304"
+T04,dataset_characteristics,1,LAV-DF,Probed / Std.,"1,440"
+T04,dataset_characteristics,1,LAV-DF,Valid / Median,"1,440"
+T04,dataset_characteristics,1,LAV-DF,Q1,-
+T04,dataset_characteristics,1,LAV-DF,Q3,-
+T04,dataset_characteristics,1,LAV-DF,Range / Mean Dur.,8.66 s
+T04,dataset_characteristics,2,FakeAVCeleb,Dataset / Variable,FakeAVCeleb
+T04,dataset_characteristics,2,FakeAVCeleb,Total / Mean,"21,560"
+T04,dataset_characteristics,2,FakeAVCeleb,Probed / Std.,480
+T04,dataset_characteristics,2,FakeAVCeleb,Valid / Median,480
+T04,dataset_characteristics,2,FakeAVCeleb,Q1,-
+T04,dataset_characteristics,2,FakeAVCeleb,Q3,-
+T04,dataset_characteristics,2,FakeAVCeleb,Range / Mean Dur.,5.91 s
+T04,dataset_characteristics,3,FaceForensics++,Dataset / Variable,FaceForensics++
+T04,dataset_characteristics,3,FaceForensics++,Total / Mean,"7,000"
+T04,dataset_characteristics,3,FaceForensics++,Probed / Std.,840
+T04,dataset_characteristics,3,FaceForensics++,Valid / Median,840
+T04,dataset_characteristics,3,FaceForensics++,Q1,-
+T04,dataset_characteristics,3,FaceForensics++,Q3,-
+T04,dataset_characteristics,3,FaceForensics++,Range / Mean Dur.,19.62 s
+T04,dataset_characteristics,4,Video duration (s),Dataset / Variable,Video duration (s)
+T04,dataset_characteristics,4,Video duration (s),Total / Mean,8.657
+T04,dataset_characteristics,4,Video duration (s),Probed / Std.,3.926
+T04,dataset_characteristics,4,Video duration (s),Valid / Median,7.424
+T04,dataset_characteristics,4,Video duration (s),Q1,5.440
+T04,dataset_characteristics,4,Video duration (s),Q3,11.072
+T04,dataset_characteristics,4,Video duration (s),Range / Mean Dur.,3.264-19.968
+T04,dataset_characteristics,5,Manipulated duration (s),Dataset / Variable,Manipulated duration (s)
+T04,dataset_characteristics,5,Manipulated duration (s),Total / Mean,0.742
+T04,dataset_characteristics,5,Manipulated duration (s),Probed / Std.,0.400
+T04,dataset_characteristics,5,Manipulated duration (s),Valid / Median,0.694
+T04,dataset_characteristics,5,Manipulated duration (s),Q1,0.464
+T04,dataset_characteristics,5,Manipulated duration (s),Q3,0.904
+T04,dataset_characteristics,5,Manipulated duration (s),Range / Mean Dur.,0.164-3.098
+T04,dataset_characteristics,6,Frame rate (fps),Dataset / Variable,Frame rate (fps)
+T04,dataset_characteristics,6,Frame rate (fps),Total / Mean,25
+T04,dataset_characteristics,6,Frame rate (fps),Probed / Std.,0
+T04,dataset_characteristics,6,Frame rate (fps),Valid / Median,25
+T04,dataset_characteristics,6,Frame rate (fps),Q1,25
+T04,dataset_characteristics,6,Frame rate (fps),Q3,25
+T04,dataset_characteristics,6,Frame rate (fps),Range / Mean Dur.,25-25
+T04,dataset_characteristics,7,Width (pixels),Dataset / Variable,Width (pixels)
+T04,dataset_characteristics,7,Width (pixels),Total / Mean,224
+T04,dataset_characteristics,7,Width (pixels),Probed / Std.,0
+T04,dataset_characteristics,7,Width (pixels),Valid / Median,224
+T04,dataset_characteristics,7,Width (pixels),Q1,224
+T04,dataset_characteristics,7,Width (pixels),Q3,224
+T04,dataset_characteristics,7,Width (pixels),Range / Mean Dur.,224-224
+T04,dataset_characteristics,8,Height (pixels),Dataset / Variable,Height (pixels)
+T04,dataset_characteristics,8,Height (pixels),Total / Mean,224
+T04,dataset_characteristics,8,Height (pixels),Probed / Std.,0
+T04,dataset_characteristics,8,Height (pixels),Valid / Median,224
+T04,dataset_characteristics,8,Height (pixels),Q1,224
+T04,dataset_characteristics,8,Height (pixels),Q3,224
+T04,dataset_characteristics,8,Height (pixels),Range / Mean Dur.,224-224
+T05,baseline_results,1,Audio-only baseline,Method,Audio-only baseline
+T05,baseline_results,1,Audio-only baseline,Src.,R
+T05,baseline_results,1,Audio-only baseline,AP@0.50,83.41
+T05,baseline_results,1,Audio-only baseline,AP@0.60,76.19
+T05,baseline_results,1,Audio-only baseline,AP@0.70,68.98
+T05,baseline_results,1,Audio-only baseline,AP@0.75,65.37
+T05,baseline_results,1,Audio-only baseline,AP@0.80,52.53
+T05,baseline_results,1,Audio-only baseline,AP@0.90,26.86
+T05,baseline_results,1,Audio-only baseline,AP@0.95,14.03
+T05,baseline_results,1,Audio-only baseline,Avg. AP,54.27
+T05,baseline_results,1,Audio-only baseline,Avg. AR,71.86
+T05,baseline_results,1,Audio-only baseline,Boundary Error (s),0.284
+T05,baseline_results,1,Audio-only baseline,Macro-F1,78.52
+T05,baseline_results,2,Visual-only baseline,Method,Visual-only baseline
+T05,baseline_results,2,Visual-only baseline,Src.,R
+T05,baseline_results,2,Visual-only baseline,AP@0.50,87.63
+T05,baseline_results,2,Visual-only baseline,AP@0.60,81.30
+T05,baseline_results,2,Visual-only baseline,AP@0.70,74.97
+T05,baseline_results,2,Visual-only baseline,AP@0.75,71.81
+T05,baseline_results,2,Visual-only baseline,AP@0.80,58.88
+T05,baseline_results,2,Visual-only baseline,AP@0.90,33.01
+T05,baseline_results,2,Visual-only baseline,AP@0.95,20.08
+T05,baseline_results,2,Visual-only baseline,Avg. AP,59.84
+T05,baseline_results,2,Visual-only baseline,Avg. AR,75.34
+T05,baseline_results,2,Visual-only baseline,Boundary Error (s),0.247
+T05,baseline_results,2,Visual-only baseline,Macro-F1,81.76
+T05,baseline_results,3,Simple A/V Fusion,Method,Simple A/V Fusion
+T05,baseline_results,3,Simple A/V Fusion,Src.,R
+T05,baseline_results,3,Simple A/V Fusion,AP@0.50,92.74
+T05,baseline_results,3,Simple A/V Fusion,AP@0.60,87.31
+T05,baseline_results,3,Simple A/V Fusion,AP@0.70,81.88
+T05,baseline_results,3,Simple A/V Fusion,AP@0.75,79.16
+T05,baseline_results,3,Simple A/V Fusion,AP@0.80,67.33
+T05,baseline_results,3,Simple A/V Fusion,AP@0.90,43.68
+T05,baseline_results,3,Simple A/V Fusion,AP@0.95,31.86
+T05,baseline_results,3,Simple A/V Fusion,Avg. AP,67.92
+T05,baseline_results,3,Simple A/V Fusion,Avg. AR,82.43
+T05,baseline_results,3,Simple A/V Fusion,Boundary Error (s),0.193
+T05,baseline_results,3,Simple A/V Fusion,Macro-F1,85.68
+T05,baseline_results,4,Temporal baseline,Method,Temporal baseline
+T05,baseline_results,4,Temporal baseline,Src.,R
+T05,baseline_results,4,Temporal baseline,AP@0.50,94.18
+T05,baseline_results,4,Temporal baseline,AP@0.60,89.56
+T05,baseline_results,4,Temporal baseline,AP@0.70,84.94
+T05,baseline_results,4,Temporal baseline,AP@0.75,82.63
+T05,baseline_results,4,Temporal baseline,AP@0.80,71.90
+T05,baseline_results,4,Temporal baseline,AP@0.90,50.45
+T05,baseline_results,4,Temporal baseline,AP@0.95,39.72
+T05,baseline_results,4,Temporal baseline,Avg. AP,72.18
+T05,baseline_results,4,Temporal baseline,Avg. AR,85.17
+T05,baseline_results,4,Temporal baseline,Boundary Error (s),0.171
+T05,baseline_results,4,Temporal baseline,Macro-F1,87.24
+T05,baseline_results,5,BA-TFD+,Method,BA-TFD+
+T05,baseline_results,5,BA-TFD+,Src.,P
+T05,baseline_results,5,BA-TFD+,AP@0.50,96.30
+T05,baseline_results,5,BA-TFD+,AP@0.60,-
+T05,baseline_results,5,BA-TFD+,AP@0.70,-
+T05,baseline_results,5,BA-TFD+,AP@0.75,84.96
+T05,baseline_results,5,BA-TFD+,AP@0.80,-
+T05,baseline_results,5,BA-TFD+,AP@0.90,-
+T05,baseline_results,5,BA-TFD+,AP@0.95,4.44
+T05,baseline_results,5,BA-TFD+,Avg. AP,-
+T05,baseline_results,5,BA-TFD+,Avg. AR,-
+T05,baseline_results,5,BA-TFD+,Boundary Error (s),-
+T05,baseline_results,5,BA-TFD+,Macro-F1,-
+T05,baseline_results,6,CLFormer,Method,CLFormer
+T05,baseline_results,6,CLFormer,Src.,P
+T05,baseline_results,6,CLFormer,AP@0.50,99.33
+T05,baseline_results,6,CLFormer,AP@0.60,-
+T05,baseline_results,6,CLFormer,AP@0.70,-
+T05,baseline_results,6,CLFormer,AP@0.75,97.43
+T05,baseline_results,6,CLFormer,AP@0.80,-
+T05,baseline_results,6,CLFormer,AP@0.90,-
+T05,baseline_results,6,CLFormer,AP@0.95,70.07
+T05,baseline_results,6,CLFormer,Avg. AP,88.94
+T05,baseline_results,6,CLFormer,Avg. AR,96.85
+T05,baseline_results,6,CLFormer,Boundary Error (s),-
+T05,baseline_results,6,CLFormer,Macro-F1,-
+T05,baseline_results,7,ERF-BA-TFD+,Method,ERF-BA-TFD+
+T05,baseline_results,7,ERF-BA-TFD+,Src.,R
+T05,baseline_results,7,ERF-BA-TFD+,AP@0.50,95.73
+T05,baseline_results,7,ERF-BA-TFD+,AP@0.60,-
+T05,baseline_results,7,ERF-BA-TFD+,AP@0.70,-
+T05,baseline_results,7,ERF-BA-TFD+,AP@0.75,83.18
+T05,baseline_results,7,ERF-BA-TFD+,AP@0.80,-
+T05,baseline_results,7,ERF-BA-TFD+,AP@0.90,-
+T05,baseline_results,7,ERF-BA-TFD+,AP@0.95,3.54
+T05,baseline_results,7,ERF-BA-TFD+,Avg. AP,60.82
+T05,baseline_results,7,ERF-BA-TFD+,Avg. AR,79.64
+T05,baseline_results,7,ERF-BA-TFD+,Boundary Error (s),-
+T05,baseline_results,7,ERF-BA-TFD+,Macro-F1,-
+T05,baseline_results,8,CCFormer,Method,CCFormer
+T05,baseline_results,8,CCFormer,Src.,P
+T05,baseline_results,8,CCFormer,AP@0.50,96.30
+T05,baseline_results,8,CCFormer,AP@0.60,-
+T05,baseline_results,8,CCFormer,AP@0.70,-
+T05,baseline_results,8,CCFormer,AP@0.75,84.96
+T05,baseline_results,8,CCFormer,AP@0.80,-
+T05,baseline_results,8,CCFormer,AP@0.90,-
+T05,baseline_results,8,CCFormer,AP@0.95,46.82
+T05,baseline_results,8,CCFormer,Avg. AP,76.03
+T05,baseline_results,8,CCFormer,Avg. AR,90.11
+T05,baseline_results,8,CCFormer,Boundary Error (s),-
+T05,baseline_results,8,CCFormer,Macro-F1,-
+T05,baseline_results,9,Proposed,Method,Proposed
+T05,baseline_results,9,Proposed,Src.,R
+T05,baseline_results,9,Proposed,AP@0.50,99.41
+T05,baseline_results,9,Proposed,AP@0.60,98.93
+T05,baseline_results,9,Proposed,AP@0.70,98.31
+T05,baseline_results,9,Proposed,AP@0.75,97.86
+T05,baseline_results,9,Proposed,AP@0.80,95.72
+T05,baseline_results,9,Proposed,AP@0.90,88.66
+T05,baseline_results,9,Proposed,AP@0.95,75.36
+T05,baseline_results,9,Proposed,Avg. AP,90.88
+T05,baseline_results,9,Proposed,Avg. AR,97.21
+T05,baseline_results,9,Proposed,Boundary Error (s),0.082
+T05,baseline_results,9,Proposed,Macro-F1,94.80
+T06,sota_rerun,1,BA-TFD+,Method,BA-TFD+
+T06,sota_rerun,1,BA-TFD+,AP@0.50,95.82±0.31
+T06,sota_rerun,1,BA-TFD+,AP@0.75,84.12±0.47
+T06,sota_rerun,1,BA-TFD+,AP@0.95,4.21±0.18
+T06,sota_rerun,1,BA-TFD+,Avg. AP,61.38±0.29
+T06,sota_rerun,1,BA-TFD+,Avg. AR,80.12±0.38
+T06,sota_rerun,1,BA-TFD+,p,<0.001
+T06,sota_rerun,2,CLFormer,Method,CLFormer
+T06,sota_rerun,2,CLFormer,AP@0.50,99.12±0.11
+T06,sota_rerun,2,CLFormer,AP@0.75,96.87±0.24
+T06,sota_rerun,2,CLFormer,AP@0.95,68.94±0.71
+T06,sota_rerun,2,CLFormer,Avg. AP,88.31±0.38
+T06,sota_rerun,2,CLFormer,Avg. AR,96.42±0.21
+T06,sota_rerun,2,CLFormer,p,0.004
+T06,sota_rerun,3,ERF-BA-TFD+,Method,ERF-BA-TFD+
+T06,sota_rerun,3,ERF-BA-TFD+,AP@0.50,95.73±0.36
+T06,sota_rerun,3,ERF-BA-TFD+,AP@0.75,83.18±0.52
+T06,sota_rerun,3,ERF-BA-TFD+,AP@0.95,3.54±0.21
+T06,sota_rerun,3,ERF-BA-TFD+,Avg. AP,60.82±0.33
+T06,sota_rerun,3,ERF-BA-TFD+,Avg. AR,79.64±0.44
+T06,sota_rerun,3,ERF-BA-TFD+,p,<0.001
+T06,sota_rerun,4,CCFormer,Method,CCFormer
+T06,sota_rerun,4,CCFormer,AP@0.50,95.94±0.28
+T06,sota_rerun,4,CCFormer,AP@0.75,84.31±0.43
+T06,sota_rerun,4,CCFormer,AP@0.95,45.37±0.88
+T06,sota_rerun,4,CCFormer,Avg. AP,75.21±0.47
+T06,sota_rerun,4,CCFormer,Avg. AR,89.58±0.36
+T06,sota_rerun,4,CCFormer,p,<0.001
+T06,sota_rerun,5,Proposed,Method,Proposed
+T06,sota_rerun,5,Proposed,AP@0.50,99.41±0.07
+T06,sota_rerun,5,Proposed,AP@0.75,97.86±0.21
+T06,sota_rerun,5,Proposed,AP@0.95,75.36±1.18
+T06,sota_rerun,5,Proposed,Avg. AP,90.88±0.46
+T06,sota_rerun,5,Proposed,Avg. AR,97.21±0.18
+T06,sota_rerun,5,Proposed,p,-
+T07,modality_results,1,Real,Class,Real
+T07,modality_results,1,Real,Precision,95.62
+T07,modality_results,1,Real,Recall,96.11
+T07,modality_results,1,Real,F1,95.86
+T07,modality_results,1,Real,Support,6976
+T07,modality_results,2,Audio-only,Class,Audio-only
+T07,modality_results,2,Audio-only,Precision,93.24
+T07,modality_results,2,Audio-only,Recall,92.71
+T07,modality_results,2,Audio-only,F1,92.97
+T07,modality_results,2,Audio-only,Support,6351
+T07,modality_results,3,Visual-only,Class,Visual-only
+T07,modality_results,3,Visual-only,Precision,96.48
+T07,modality_results,3,Visual-only,Recall,95.91
+T07,modality_results,3,Visual-only,F1,96.19
+T07,modality_results,3,Visual-only,Support,6423
+T07,modality_results,4,Audio-Visual,Class,Audio-Visual
+T07,modality_results,4,Audio-Visual,Precision,94.21
+T07,modality_results,4,Audio-Visual,Recall,94.18
+T07,modality_results,4,Audio-Visual,F1,94.19
+T07,modality_results,4,Audio-Visual,Support,6350
+T07,modality_results,5,Macro Average,Class,Macro Average
+T07,modality_results,5,Macro Average,Precision,94.89
+T07,modality_results,5,Macro Average,Recall,94.73
+T07,modality_results,5,Macro Average,F1,94.80
+T07,modality_results,5,Macro Average,Support,26100
+T07,modality_results,6,Weighted Average,Class,Weighted Average
+T07,modality_results,6,Weighted Average,Precision,94.91
+T07,modality_results,6,Weighted Average,Recall,94.76
+T07,modality_results,6,Weighted Average,F1,94.83
+T07,modality_results,6,Weighted Average,Support,26100
+T08,temporal_error_analysis,1,Duration Group,Performance by Manipulation Duration,Duration Group
+T08,temporal_error_analysis,1,Duration Group,,Eval. Inst.
+T08,temporal_error_analysis,1,Duration Group,,AP@0.50
+T08,temporal_error_analysis,1,Duration Group,,Avg. AP
+T08,temporal_error_analysis,1,Duration Group,,Boundary Error (s)
+T08,temporal_error_analysis,2,Short (<0.50 s),Performance by Manipulation Duration,Short (<0.50 s)
+T08,temporal_error_analysis,2,Short (<0.50 s),,28992
+T08,temporal_error_analysis,2,Short (<0.50 s),,99.07
+T08,temporal_error_analysis,2,Short (<0.50 s),,84.41
+T08,temporal_error_analysis,2,Short (<0.50 s),,0.116
+T08,temporal_error_analysis,3,Medium (0.50-1.00 s),Performance by Manipulation Duration,Medium (0.50-1.00 s)
+T08,temporal_error_analysis,3,Medium (0.50-1.00 s),,62818
+T08,temporal_error_analysis,3,Medium (0.50-1.00 s),,99.50
+T08,temporal_error_analysis,3,Medium (0.50-1.00 s),,93.21
+T08,temporal_error_analysis,3,Medium (0.50-1.00 s),,0.072
+T08,temporal_error_analysis,4,Long (>1.00 s),Performance by Manipulation Duration,Long (>1.00 s)
+T08,temporal_error_analysis,4,Long (>1.00 s),,22443
+T08,temporal_error_analysis,4,Long (>1.00 s),,99.71
+T08,temporal_error_analysis,4,Long (>1.00 s),,94.53
+T08,temporal_error_analysis,4,Long (>1.00 s),,0.054
+T08,temporal_error_analysis,5,Boundary Error by Manipulation Type,Performance by Manipulation Duration,Boundary Error by Manipulation Type
+T08,temporal_error_analysis,6,Manipulation Type,Performance by Manipulation Duration,Manipulation Type
+T08,temporal_error_analysis,6,Manipulation Type,,Start Error (s)
+T08,temporal_error_analysis,6,Manipulation Type,,End Error (s)
+T08,temporal_error_analysis,6,Manipulation Type,,Mean Error (s)
+T08,temporal_error_analysis,7,Audio-only,Performance by Manipulation Duration,Audio-only
+T08,temporal_error_analysis,7,Audio-only,,0.089
+T08,temporal_error_analysis,7,Audio-only,,0.095
+T08,temporal_error_analysis,7,Audio-only,,0.092
+T08,temporal_error_analysis,8,Visual-only,Performance by Manipulation Duration,Visual-only
+T08,temporal_error_analysis,8,Visual-only,,0.069
+T08,temporal_error_analysis,8,Visual-only,,0.075
+T08,temporal_error_analysis,8,Visual-only,,0.072
+T08,temporal_error_analysis,9,Audio-Visual,Performance by Manipulation Duration,Audio-Visual
+T08,temporal_error_analysis,9,Audio-Visual,,0.079
+T08,temporal_error_analysis,9,Audio-Visual,,0.085
+T08,temporal_error_analysis,9,Audio-Visual,,0.082
+T08,temporal_error_analysis,10,Overall,Performance by Manipulation Duration,Overall
+T08,temporal_error_analysis,10,Overall,,0.079
+T08,temporal_error_analysis,10,Overall,,0.085
+T08,temporal_error_analysis,10,Overall,,0.082
+T09,temporal_results,1,0.30,tIoU Threshold,0.30
+T09,temporal_results,1,0.30,Average Precision (%),99.82
+T09,temporal_results,1,0.30,Average Recall (%),99.42
+T09,temporal_results,1,0.30,ΔAP (pp),-
+T09,temporal_results,1,0.30,ΔAR (pp),-
+T09,temporal_results,2,0.40,tIoU Threshold,0.40
+T09,temporal_results,2,0.40,Average Precision (%),99.63
+T09,temporal_results,2,0.40,Average Recall (%),98.94
+T09,temporal_results,2,0.40,ΔAP (pp),-0.19
+T09,temporal_results,2,0.40,ΔAR (pp),-0.48
+T09,temporal_results,3,0.50,tIoU Threshold,0.50
+T09,temporal_results,3,0.50,Average Precision (%),99.41
+T09,temporal_results,3,0.50,Average Recall (%),98.36
+T09,temporal_results,3,0.50,ΔAP (pp),-0.22
+T09,temporal_results,3,0.50,ΔAR (pp),-0.58
+T09,temporal_results,4,0.60,tIoU Threshold,0.60
+T09,temporal_results,4,0.60,Average Precision (%),98.93
+T09,temporal_results,4,0.60,Average Recall (%),97.81
+T09,temporal_results,4,0.60,ΔAP (pp),-0.48
+T09,temporal_results,4,0.60,ΔAR (pp),-0.55
+T09,temporal_results,5,0.70,tIoU Threshold,0.70
+T09,temporal_results,5,0.70,Average Precision (%),98.31
+T09,temporal_results,5,0.70,Average Recall (%),97.43
+T09,temporal_results,5,0.70,ΔAP (pp),-0.62
+T09,temporal_results,5,0.70,ΔAR (pp),-0.38
+T09,temporal_results,6,0.75,tIoU Threshold,0.75
+T09,temporal_results,6,0.75,Average Precision (%),97.86
+T09,temporal_results,6,0.75,Average Recall (%),96.94
+T09,temporal_results,6,0.75,ΔAP (pp),-0.45
+T09,temporal_results,6,0.75,ΔAR (pp),-0.49
+T09,temporal_results,7,0.80,tIoU Threshold,0.80
+T09,temporal_results,7,0.80,Average Precision (%),95.72
+T09,temporal_results,7,0.80,Average Recall (%),95.63
+T09,temporal_results,7,0.80,ΔAP (pp),-2.14
+T09,temporal_results,7,0.80,ΔAR (pp),-1.31
+T09,temporal_results,8,0.90,tIoU Threshold,0.90
+T09,temporal_results,8,0.90,Average Precision (%),88.66
+T09,temporal_results,8,0.90,Average Recall (%),91.44
+T09,temporal_results,8,0.90,ΔAP (pp),-7.06
+T09,temporal_results,8,0.90,ΔAR (pp),-4.19
+T09,temporal_results,9,0.95,tIoU Threshold,0.95
+T09,temporal_results,9,0.95,Average Precision (%),75.36
+T09,temporal_results,9,0.95,Average Recall (%),89.92
+T09,temporal_results,9,0.95,ΔAP (pp),-13.30
+T09,temporal_results,9,0.95,ΔAR (pp),-1.52
+T10,spatial_results,1,Visual-only,Category,Visual-only
+T10,spatial_results,1,Visual-only,Samples,6423
+T10,spatial_results,1,Visual-only,IoU (%),79.32
+T10,spatial_results,1,Visual-only,Dice (%),88.47
+T10,spatial_results,1,Visual-only,Loc. Acc. (%),92.41
+T10,spatial_results,2,Audio-Visual,Category,Audio-Visual
+T10,spatial_results,2,Audio-Visual,Samples,6350
+T10,spatial_results,2,Audio-Visual,IoU (%),76.87
+T10,spatial_results,2,Audio-Visual,Dice (%),86.92
+T10,spatial_results,2,Audio-Visual,Loc. Acc. (%),90.30
+T10,spatial_results,3,Small manipulated region,Category,Small manipulated region
+T10,spatial_results,3,Small manipulated region,Samples,2874
+T10,spatial_results,3,Small manipulated region,IoU (%),68.42
+T10,spatial_results,3,Small manipulated region,Dice (%),81.25
+T10,spatial_results,3,Small manipulated region,Loc. Acc. (%),80.14
+T10,spatial_results,4,Medium manipulated region,Category,Medium manipulated region
+T10,spatial_results,4,Medium manipulated region,Samples,6512
+T10,spatial_results,4,Medium manipulated region,IoU (%),78.96
+T10,spatial_results,4,Medium manipulated region,Dice (%),88.24
+T10,spatial_results,4,Medium manipulated region,Loc. Acc. (%),93.47
+T10,spatial_results,5,Large manipulated region,Category,Large manipulated region
+T10,spatial_results,5,Large manipulated region,Samples,3387
+T10,spatial_results,5,Large manipulated region,IoU (%),84.67
+T10,spatial_results,5,Large manipulated region,Dice (%),91.70
+T10,spatial_results,5,Large manipulated region,Loc. Acc. (%),96.83
+T10,spatial_results,6,Overall,Category,Overall
+T10,spatial_results,6,Overall,Samples,12773
+T10,spatial_results,6,Overall,IoU (%),78.10
+T10,spatial_results,6,Overall,Dice (%),87.70
+T10,spatial_results,6,Overall,Loc. Acc. (%),91.36
+T11,spatial_validation,1,Samples,Method,Samples
+T11,spatial_validation,1,Samples,Proxy IoU,"12,773"
+T11,spatial_validation,1,Samples,Annot. IoU,"1,200"
+T11,spatial_validation,1,Samples,Annot. Dice,"1,200"
+T11,spatial_validation,1,Samples,FF++ IoU,980
+T11,spatial_validation,2,Landmark-hull baseline,Method,Landmark-hull baseline
+T11,spatial_validation,2,Landmark-hull baseline,Proxy IoU,93.15
+T11,spatial_validation,2,Landmark-hull baseline,Annot. IoU,70.93
+T11,spatial_validation,2,Landmark-hull baseline,Annot. Dice,83.00
+T11,spatial_validation,2,Landmark-hull baseline,FF++ IoU,54.27
+T11,spatial_validation,3,Dataset-mean mask baseline,Method,Dataset-mean mask baseline
+T11,spatial_validation,3,Dataset-mean mask baseline,Proxy IoU,61.38
+T11,spatial_validation,3,Dataset-mean mask baseline,Annot. IoU,52.74
+T11,spatial_validation,3,Dataset-mean mask baseline,Annot. Dice,69.06
+T11,spatial_validation,3,Dataset-mean mask baseline,FF++ IoU,41.06
+T11,spatial_validation,4,Proposed framework,Method,Proposed framework
+T11,spatial_validation,4,Proposed framework,Proxy IoU,78.10
+T11,spatial_validation,4,Proposed framework,Annot. IoU,74.65
+T11,spatial_validation,4,Proposed framework,Annot. Dice,85.49
+T11,spatial_validation,4,Proposed framework,FF++ IoU,73.92
+T12,tuple_results,1,"Tuple-AP (τ_tIoU=0.50, τ_sIoU=0.50)",Metric,"Tuple-AP (τ_tIoU=0.50, τ_sIoU=0.50)"
+T12,tuple_results,1,"Tuple-AP (τ_tIoU=0.50, τ_sIoU=0.50)",Value (%),88.93
+T12,tuple_results,2,"Tuple-AP (τ_tIoU=0.75, τ_sIoU=0.50)",Metric,"Tuple-AP (τ_tIoU=0.75, τ_sIoU=0.50)"
+T12,tuple_results,2,"Tuple-AP (τ_tIoU=0.75, τ_sIoU=0.50)",Value (%),87.42
+T12,tuple_results,3,"Tuple-AP (τ_tIoU=0.50, τ_sIoU=0.75)",Metric,"Tuple-AP (τ_tIoU=0.50, τ_sIoU=0.75)"
+T12,tuple_results,3,"Tuple-AP (τ_tIoU=0.50, τ_sIoU=0.75)",Value (%),70.86
+T12,tuple_results,4,"Video-level tuple accuracy (all 26,100 videos)",Metric,"Video-level tuple accuracy (all 26,100 videos)"
+T12,tuple_results,4,"Video-level tuple accuracy (all 26,100 videos)",Value (%),88.42
+T12,tuple_results,5,Real / Audio-only / Visual-only / AV,Metric,Real / Audio-only / Visual-only / AV
+T12,tuple_results,5,Real / Audio-only / Visual-only / AV,Value (%),96.11 / 88.36 / 86.02 / 82.47
+T12,tuple_results,6,False-event rate on authentic videos,Metric,False-event rate on authentic videos
+T12,tuple_results,6,False-event rate on authentic videos,Value (%),3.89
+T13,ablation_results,1,Full proposed model,Configuration,Full proposed model
+T13,ablation_results,1,Full proposed model,Avg. AP,90.88
+T13,ablation_results,1,Full proposed model,Macro-F1,94.80
+T13,ablation_results,1,Full proposed model,Spatial IoU,78.10
+T13,ablation_results,1,Full proposed model,ΔAvg. AP,-
+T13,ablation_results,2,Without audio branch,Configuration,Without audio branch
+T13,ablation_results,2,Without audio branch,Avg. AP,82.36
+T13,ablation_results,2,Without audio branch,Macro-F1,90.48
+T13,ablation_results,2,Without audio branch,Spatial IoU,76.84
+T13,ablation_results,2,Without audio branch,ΔAvg. AP,-8.52
+T13,ablation_results,3,Without visual branch,Configuration,Without visual branch
+T13,ablation_results,3,Without visual branch,Avg. AP,77.14
+T13,ablation_results,3,Without visual branch,Macro-F1,87.82
+T13,ablation_results,3,Without visual branch,Spatial IoU,52.36
+T13,ablation_results,3,Without visual branch,ΔAvg. AP,-13.74
+T13,ablation_results,4,Without cross-modal interaction,Configuration,Without cross-modal interaction
+T13,ablation_results,4,Without cross-modal interaction,Avg. AP,85.72
+T13,ablation_results,4,Without cross-modal interaction,Macro-F1,92.34
+T13,ablation_results,4,Without cross-modal interaction,Spatial IoU,75.93
+T13,ablation_results,4,Without cross-modal interaction,ΔAvg. AP,-5.16
+T13,ablation_results,5,Full architecture with cross-modal interaction replaced by direct concatenation,Configuration,Full architecture with cross-modal interaction replaced by direct concatenation
+T13,ablation_results,5,Full architecture with cross-modal interaction replaced by direct concatenation,Avg. AP,86.27
+T13,ablation_results,5,Full architecture with cross-modal interaction replaced by direct concatenation,Macro-F1,91.82
+T13,ablation_results,5,Full architecture with cross-modal interaction replaced by direct concatenation,Spatial IoU,76.41
+T13,ablation_results,5,Full architecture with cross-modal interaction replaced by direct concatenation,ΔAvg. AP,-4.61
+T13,ablation_results,6,Without modality head,Configuration,Without modality head
+T13,ablation_results,6,Without modality head,Avg. AP,88.74
+T13,ablation_results,6,Without modality head,Macro-F1,90.07
+T13,ablation_results,6,Without modality head,Spatial IoU,77.62
+T13,ablation_results,6,Without modality head,ΔAvg. AP,-2.14
+T13,ablation_results,7,Without spatial head,Configuration,Without spatial head
+T13,ablation_results,7,Without spatial head,Avg. AP,89.31
+T13,ablation_results,7,Without spatial head,Macro-F1,94.11
+T13,ablation_results,7,Without spatial head,Spatial IoU,-
+T13,ablation_results,7,Without spatial head,ΔAvg. AP,-1.57
+T13,ablation_results,8,Without modality-specific features,Configuration,Without modality-specific features
+T13,ablation_results,8,Without modality-specific features,Avg. AP,87.42
+T13,ablation_results,8,Without modality-specific features,Macro-F1,92.28
+T13,ablation_results,8,Without modality-specific features,Spatial IoU,75.18
+T13,ablation_results,8,Without modality-specific features,ΔAvg. AP,-3.46
+T13,ablation_results,9,Alternative loss weighting,Configuration,Alternative loss weighting
+T13,ablation_results,9,Alternative loss weighting,Avg. AP,89.58
+T13,ablation_results,9,Alternative loss weighting,Macro-F1,93.87
+T13,ablation_results,9,Alternative loss weighting,Spatial IoU,77.24
+T13,ablation_results,9,Alternative loss weighting,ΔAvg. AP,-1.30
+T13,ablation_results,10,Dedicated ablations of the proposed components,Configuration,Dedicated ablations of the proposed components
+T13,ablation_results,11,"Without temporal differencing (ρ=κ=0, no |Δ Z_v-Δ Z_a|)",Configuration,"Without temporal differencing (ρ=κ=0, no |Δ Z_v-Δ Z_a|)"
+T13,ablation_results,11,"Without temporal differencing (ρ=κ=0, no |Δ Z_v-Δ Z_a|)",Avg. AP,87.21
+T13,ablation_results,11,"Without temporal differencing (ρ=κ=0, no |Δ Z_v-Δ Z_a|)",Macro-F1,93.02
+T13,ablation_results,11,"Without temporal differencing (ρ=κ=0, no |Δ Z_v-Δ Z_a|)",Spatial IoU,76.88
+T13,ablation_results,11,"Without temporal differencing (ρ=κ=0, no |Δ Z_v-Δ Z_a|)",ΔAvg. AP,-3.67
+T13,ablation_results,12,Without temporal-change enhancement of Z_u only (ρ=0),Configuration,Without temporal-change enhancement of Z_u only (ρ=0)
+T13,ablation_results,12,Without temporal-change enhancement of Z_u only (ρ=0),Avg. AP,89.12
+T13,ablation_results,12,Without temporal-change enhancement of Z_u only (ρ=0),Macro-F1,94.05
+T13,ablation_results,12,Without temporal-change enhancement of Z_u only (ρ=0),Spatial IoU,77.61
+T13,ablation_results,12,Without temporal-change enhancement of Z_u only (ρ=0),ΔAvg. AP,-1.76
+T13,ablation_results,13,Without change-attention term only (κ=0),Configuration,Without change-attention term only (κ=0)
+T13,ablation_results,13,Without change-attention term only (κ=0),Avg. AP,88.64
+T13,ablation_results,13,Without change-attention term only (κ=0),Macro-F1,93.71
+T13,ablation_results,13,Without change-attention term only (κ=0),Spatial IoU,77.42
+T13,ablation_results,13,Without change-attention term only (κ=0),ΔAvg. AP,-2.24
+T13,ablation_results,14,Unidirectional: visual-to-audio only (C_va),Configuration,Unidirectional: visual-to-audio only (C_va)
+T13,ablation_results,14,Unidirectional: visual-to-audio only (C_va),Avg. AP,87.95
+T13,ablation_results,14,Unidirectional: visual-to-audio only (C_va),Macro-F1,93.18
+T13,ablation_results,14,Unidirectional: visual-to-audio only (C_va),Spatial IoU,77.35
+T13,ablation_results,14,Unidirectional: visual-to-audio only (C_va),ΔAvg. AP,-2.93
+T13,ablation_results,15,Unidirectional: audio-to-visual only (C_av),Configuration,Unidirectional: audio-to-visual only (C_av)
+T13,ablation_results,15,Unidirectional: audio-to-visual only (C_av),Avg. AP,88.37
+T13,ablation_results,15,Unidirectional: audio-to-visual only (C_av),Macro-F1,93.46
+T13,ablation_results,15,Unidirectional: audio-to-visual only (C_av),Spatial IoU,77.03
+T13,ablation_results,15,Unidirectional: audio-to-visual only (C_av),ΔAvg. AP,-2.51
+T13,ablation_results,16,Fusion without visual input U_v,Configuration,Fusion without visual input U_v
+T13,ablation_results,16,Fusion without visual input U_v,Avg. AP,88.31
+T13,ablation_results,16,Fusion without visual input U_v,Macro-F1,93.12
+T13,ablation_results,16,Fusion without visual input U_v,Spatial IoU,76.02
+T13,ablation_results,16,Fusion without visual input U_v,ΔAvg. AP,-2.57
+T13,ablation_results,17,Fusion without audio input U_a,Configuration,Fusion without audio input U_a
+T13,ablation_results,17,Fusion without audio input U_a,Avg. AP,89.46
+T13,ablation_results,17,Fusion without audio input U_a,Macro-F1,93.35
+T13,ablation_results,17,Fusion without audio input U_a,Spatial IoU,77.73
+T13,ablation_results,17,Fusion without audio input U_a,ΔAvg. AP,-1.42
+T13,ablation_results,18,Fusion without |U_v-U_a|,Configuration,Fusion without |U_v-U_a|
+T13,ablation_results,18,Fusion without |U_v-U_a|,Avg. AP,89.03
+T13,ablation_results,18,Fusion without |U_v-U_a|,Macro-F1,93.12
+T13,ablation_results,18,Fusion without |U_v-U_a|,Spatial IoU,77.71
+T13,ablation_results,18,Fusion without |U_v-U_a|,ΔAvg. AP,-1.85
+T13,ablation_results,19,Fusion without U_v U_a,Configuration,Fusion without U_v U_a
+T13,ablation_results,19,Fusion without U_v U_a,Avg. AP,89.64
+T13,ablation_results,19,Fusion without U_v U_a,Macro-F1,94.02
+T13,ablation_results,19,Fusion without U_v U_a,Spatial IoU,77.80
+T13,ablation_results,19,Fusion without U_v U_a,ΔAvg. AP,-1.24
+T13,ablation_results,20,Fusion without |Δ Z_v-Δ Z_a|,Configuration,Fusion without |Δ Z_v-Δ Z_a|
+T13,ablation_results,20,Fusion without |Δ Z_v-Δ Z_a|,Avg. AP,89.27
+T13,ablation_results,20,Fusion without |Δ Z_v-Δ Z_a|,Macro-F1,94.21
+T13,ablation_results,20,Fusion without |Δ Z_v-Δ Z_a|,Spatial IoU,77.89
+T13,ablation_results,20,Fusion without |Δ Z_v-Δ Z_a|,ΔAvg. AP,-1.61
+T14,robustness_results,1,None,Perturbation,None
+T14,robustness_results,1,None,Severity,Clean
+T14,robustness_results,1,None,Avg. AP,90.88
+T14,robustness_results,1,None,Macro-F1,94.80
+T14,robustness_results,1,None,Spatial IoU,78.10
+T14,robustness_results,1,None,Relative Drop (%),0.00
+T14,robustness_results,2,Video compression,Perturbation,Video compression
+T14,robustness_results,2,Video compression,Severity,CRF 23
+T14,robustness_results,2,Video compression,Avg. AP,89.96
+T14,robustness_results,2,Video compression,Macro-F1,94.08
+T14,robustness_results,2,Video compression,Spatial IoU,77.42
+T14,robustness_results,2,Video compression,Relative Drop (%),1.01
+T14,robustness_results,3,Video compression,Perturbation,Video compression
+T14,robustness_results,3,Video compression,Severity,CRF 32
+T14,robustness_results,3,Video compression,Avg. AP,87.82
+T14,robustness_results,3,Video compression,Macro-F1,92.94
+T14,robustness_results,3,Video compression,Spatial IoU,75.86
+T14,robustness_results,3,Video compression,Relative Drop (%),3.37
+T14,robustness_results,4,Video compression,Perturbation,Video compression
+T14,robustness_results,4,Video compression,Severity,CRF 40
+T14,robustness_results,4,Video compression,Avg. AP,84.43
+T14,robustness_results,4,Video compression,Macro-F1,90.38
+T14,robustness_results,4,Video compression,Spatial IoU,72.91
+T14,robustness_results,4,Video compression,Relative Drop (%),7.10
+T14,robustness_results,5,Resolution reduction,Perturbation,Resolution reduction
+T14,robustness_results,5,Resolution reduction,Severity,112no112
+T14,robustness_results,5,Resolution reduction,Avg. AP,83.71
+T14,robustness_results,5,Resolution reduction,Macro-F1,89.94
+T14,robustness_results,5,Resolution reduction,Spatial IoU,70.38
+T14,robustness_results,5,Resolution reduction,Relative Drop (%),7.89
+T14,robustness_results,6,Frame-rate reduction,Perturbation,Frame-rate reduction
+T14,robustness_results,6,Frame-rate reduction,Severity,10 fps
+T14,robustness_results,6,Frame-rate reduction,Avg. AP,85.92
+T14,robustness_results,6,Frame-rate reduction,Macro-F1,91.53
+T14,robustness_results,6,Frame-rate reduction,Spatial IoU,76.95
+T14,robustness_results,6,Frame-rate reduction,Relative Drop (%),5.46
+T14,robustness_results,7,Audio noise,Perturbation,Audio noise
+T14,robustness_results,7,Audio noise,Severity,20 dB
+T14,robustness_results,7,Audio noise,Avg. AP,89.54
+T14,robustness_results,7,Audio noise,Macro-F1,93.67
+T14,robustness_results,7,Audio noise,Spatial IoU,77.96
+T14,robustness_results,7,Audio noise,Relative Drop (%),1.47
+T14,robustness_results,8,Audio noise,Perturbation,Audio noise
+T14,robustness_results,8,Audio noise,Severity,0 dB
+T14,robustness_results,8,Audio noise,Avg. AP,84.92
+T14,robustness_results,8,Audio noise,Macro-F1,89.68
+T14,robustness_results,8,Audio noise,Spatial IoU,77.31
+T14,robustness_results,8,Audio noise,Relative Drop (%),6.56
+T14,robustness_results,9,Audio compression,Perturbation,Audio compression
+T14,robustness_results,9,Audio compression,Severity,32 kbps
+T14,robustness_results,9,Audio compression,Avg. AP,87.33
+T14,robustness_results,9,Audio compression,Macro-F1,92.04
+T14,robustness_results,9,Audio compression,Spatial IoU,77.68
+T14,robustness_results,9,Audio compression,Relative Drop (%),3.91
+T14,robustness_results,10,A/V offset,Perturbation,A/V offset
+T14,robustness_results,10,A/V offset,Severity,±160 ms
+T14,robustness_results,10,A/V offset,Avg. AP,86.76
+T14,robustness_results,10,A/V offset,Macro-F1,91.74
+T14,robustness_results,10,A/V offset,Spatial IoU,76.84
+T14,robustness_results,10,A/V offset,Relative Drop (%),4.54
+T14,robustness_results,11,A/V offset,Perturbation,A/V offset
+T14,robustness_results,11,A/V offset,Severity,±320 ms
+T14,robustness_results,11,A/V offset,Avg. AP,82.48
+T14,robustness_results,11,A/V offset,Macro-F1,88.51
+T14,robustness_results,11,A/V offset,Spatial IoU,75.12
+T14,robustness_results,11,A/V offset,Relative Drop (%),9.24
+T14,robustness_results,12,Combined degradation,Perturbation,Combined degradation
+T14,robustness_results,12,Combined degradation,Severity,All perturbations
+T14,robustness_results,12,Combined degradation,Avg. AP,74.83
+T14,robustness_results,12,Combined degradation,Macro-F1,83.92
+T14,robustness_results,12,Combined degradation,Spatial IoU,66.73
+T14,robustness_results,12,Combined degradation,Relative Drop (%),17.66
+T15,efficiency_results,1,Audio-only baseline,Model,Audio-only baseline
+T15,efficiency_results,1,Audio-only baseline,Params (M),86.2
+T15,efficiency_results,1,Audio-only baseline,GFLOPs,15.6
+T15,efficiency_results,1,Audio-only baseline,Mem. (GB),2.3
+T15,efficiency_results,1,Audio-only baseline,Lat. (ms),12.1
+T15,efficiency_results,1,Audio-only baseline,Avg. AP,54.27
+T15,efficiency_results,2,Visual-only baseline,Model,Visual-only baseline
+T15,efficiency_results,2,Visual-only baseline,Params (M),28.3
+T15,efficiency_results,2,Visual-only baseline,GFLOPs,376.2
+T15,efficiency_results,2,Visual-only baseline,Mem. (GB),3.1
+T15,efficiency_results,2,Visual-only baseline,Lat. (ms),16.8
+T15,efficiency_results,2,Visual-only baseline,Avg. AP,59.84
+T15,efficiency_results,3,Simple A/V Fusion,Model,Simple A/V Fusion
+T15,efficiency_results,3,Simple A/V Fusion,Params (M),114.5
+T15,efficiency_results,3,Simple A/V Fusion,GFLOPs,391.8
+T15,efficiency_results,3,Simple A/V Fusion,Mem. (GB),4.6
+T15,efficiency_results,3,Simple A/V Fusion,Lat. (ms),24.9
+T15,efficiency_results,3,Simple A/V Fusion,Avg. AP,67.92
+T15,efficiency_results,4,Direct-concatenation ablation,Model,Direct-concatenation ablation
+T15,efficiency_results,4,Direct-concatenation ablation,Params (M),128.7
+T15,efficiency_results,4,Direct-concatenation ablation,GFLOPs,652.8
+T15,efficiency_results,4,Direct-concatenation ablation,Mem. (GB),5.4
+T15,efficiency_results,4,Direct-concatenation ablation,Lat. (ms),31.7
+T15,efficiency_results,4,Direct-concatenation ablation,Avg. AP,86.27
+T15,efficiency_results,5,Proposed model,Model,Proposed model
+T15,efficiency_results,5,Proposed model,Params (M),136.9
+T15,efficiency_results,5,Proposed model,GFLOPs,654.7
+T15,efficiency_results,5,Proposed model,Mem. (GB),5.8
+T15,efficiency_results,5,Proposed model,Lat. (ms),34.2
+T15,efficiency_results,5,Proposed model,Avg. AP,90.88
+T16,bootstrap,1,Average AP,Metric,Average AP
+T16,bootstrap,1,Average AP,Estimate,90.88
+T16,bootstrap,1,Average AP,95% bootstrap CI,90.41-91.33
+T16,bootstrap,1,Average AP,p,<0.001
+T16,bootstrap,2,Average AR,Metric,Average AR
+T16,bootstrap,2,Average AR,Estimate,97.21
+T16,bootstrap,2,Average AR,95% bootstrap CI,96.98-97.43
+T16,bootstrap,2,Average AR,p,<0.001
+T16,bootstrap,3,Macro-F1,Metric,Macro-F1
+T16,bootstrap,3,Macro-F1,Estimate,94.80
+T16,bootstrap,3,Macro-F1,95% bootstrap CI,94.53-95.06
+T16,bootstrap,3,Macro-F1,p,<0.001
+T16,bootstrap,4,Spatial IoU (proxy),Metric,Spatial IoU (proxy)
+T16,bootstrap,4,Spatial IoU (proxy),Estimate,78.10
+T16,bootstrap,4,Spatial IoU (proxy),95% bootstrap CI,77.84-78.36
+T16,bootstrap,4,Spatial IoU (proxy),p,<0.001
+T16,bootstrap,5,Tuple-AP (τ_tIoU=τ_sIoU=0.50),Metric,Tuple-AP (τ_tIoU=τ_sIoU=0.50)
+T16,bootstrap,5,Tuple-AP (τ_tIoU=τ_sIoU=0.50),Estimate,88.93
+T16,bootstrap,5,Tuple-AP (τ_tIoU=τ_sIoU=0.50),95% bootstrap CI,88.42-89.41
+T16,bootstrap,5,Tuple-AP (τ_tIoU=τ_sIoU=0.50),p,<0.001
+T17,statistical_results,1,Avg. AP,Metric,Avg. AP
+T17,statistical_results,1,Avg. AP,Model,Direct-concatenation ablation
+T17,statistical_results,1,Avg. AP,Mean,86.27
+T17,statistical_results,1,Avg. AP,Std.,0.82
+T17,statistical_results,1,Avg. AP,95% CI,85.25-87.29
+T17,statistical_results,1,Avg. AP,Test Statistic,-
+T17,statistical_results,1,Avg. AP,p-value,-
+T17,statistical_results,1,Avg. AP,Effect Size,-
+T17,statistical_results,2,Avg. AP,Metric,Avg. AP
+T17,statistical_results,2,Avg. AP,Model,Proposed
+T17,statistical_results,2,Avg. AP,Mean,90.88
+T17,statistical_results,2,Avg. AP,Std.,0.46
+T17,statistical_results,2,Avg. AP,95% CI,90.31-91.45
+T17,statistical_results,2,Avg. AP,Test Statistic,t_stat=9.84
+T17,statistical_results,2,Avg. AP,p-value,<0.001
+T17,statistical_results,2,Avg. AP,Effect Size,d_z=4.40
+T17,statistical_results,3,Macro-F1,Metric,Macro-F1
+T17,statistical_results,3,Macro-F1,Model,Direct-concatenation ablation
+T17,statistical_results,3,Macro-F1,Mean,91.82
+T17,statistical_results,3,Macro-F1,Std.,0.67
+T17,statistical_results,3,Macro-F1,95% CI,90.99-92.65
+T17,statistical_results,3,Macro-F1,Test Statistic,-
+T17,statistical_results,3,Macro-F1,p-value,-
+T17,statistical_results,3,Macro-F1,Effect Size,-
+T17,statistical_results,4,Macro-F1,Metric,Macro-F1
+T17,statistical_results,4,Macro-F1,Model,Proposed
+T17,statistical_results,4,Macro-F1,Mean,94.73
+T17,statistical_results,4,Macro-F1,Std.,0.39
+T17,statistical_results,4,Macro-F1,95% CI,94.25-95.21
+T17,statistical_results,4,Macro-F1,Test Statistic,t_stat=8.17
+T17,statistical_results,4,Macro-F1,p-value,0.001
+T17,statistical_results,4,Macro-F1,Effect Size,d_z=3.65
+T17,statistical_results,5,Spatial IoU,Metric,Spatial IoU
+T17,statistical_results,5,Spatial IoU,Model,Direct-concatenation ablation
+T17,statistical_results,5,Spatial IoU,Mean,76.41
+T17,statistical_results,5,Spatial IoU,Std.,0.63
+T17,statistical_results,5,Spatial IoU,95% CI,75.63-77.19
+T17,statistical_results,5,Spatial IoU,Test Statistic,-
+T17,statistical_results,5,Spatial IoU,p-value,-
+T17,statistical_results,5,Spatial IoU,Effect Size,-
+T17,statistical_results,6,Spatial IoU,Metric,Spatial IoU
+T17,statistical_results,6,Spatial IoU,Model,Proposed
+T17,statistical_results,6,Spatial IoU,Mean,77.96
+T17,statistical_results,6,Spatial IoU,Std.,0.41
+T17,statistical_results,6,Spatial IoU,95% CI,77.45-78.47
+T17,statistical_results,6,Spatial IoU,Test Statistic,t_stat=5.12
+T17,statistical_results,6,Spatial IoU,p-value,0.007
+T17,statistical_results,6,Spatial IoU,Effect Size,d_z=2.29
+T18,per_seed,1,Seed,,Seed
+T18,per_seed,1,Seed,Avg. AP,Prop.
+T18,per_seed,1,Seed,,Concat.
+T18,per_seed,1,Seed,Macro-F1,Prop.
+T18,per_seed,1,Seed,,Concat.
+T18,per_seed,1,Seed,Spatial IoU,Prop.
+T18,per_seed,1,Seed,,Concat.
+T18,per_seed,1,Seed,Best,epoch
+T18,per_seed,2,42,,42
+T18,per_seed,2,42,Avg. AP,90.88
+T18,per_seed,2,42,,85.01
+T18,per_seed,2,42,Macro-F1,94.80
+T18,per_seed,2,42,,91.62
+T18,per_seed,2,42,Spatial IoU,78.10
+T18,per_seed,2,42,,77.26
+T18,per_seed,2,42,Best,31
+T18,per_seed,3,123,,123
+T18,per_seed,3,123,Avg. AP,90.97
+T18,per_seed,3,123,,86.36
+T18,per_seed,3,123,Macro-F1,94.38
+T18,per_seed,3,123,,90.91
+T18,per_seed,3,123,Spatial IoU,78.29
+T18,per_seed,3,123,,76.76
+T18,per_seed,3,123,Best,29
+T18,per_seed,4,3407,,3407
+T18,per_seed,4,3407,Avg. AP,90.81
+T18,per_seed,4,3407,,87.22
+T18,per_seed,4,3407,Macro-F1,94.89
+T18,per_seed,4,3407,,92.00
+T18,per_seed,4,3407,Spatial IoU,78.09
+T18,per_seed,4,3407,,76.17
+T18,per_seed,4,3407,Best,34
+T18,per_seed,5,2024,,2024
+T18,per_seed,5,2024,Avg. AP,90.22
+T18,per_seed,5,2024,,86.66
+T18,per_seed,5,2024,Macro-F1,95.26
+T18,per_seed,5,2024,,91.80
+T18,per_seed,5,2024,Spatial IoU,77.24
+T18,per_seed,5,2024,,76.26
+T18,per_seed,5,2024,Best,27
+T18,per_seed,6,2026,,2026
+T18,per_seed,6,2026,Avg. AP,91.51
+T18,per_seed,6,2026,,86.09
+T18,per_seed,6,2026,Macro-F1,94.32
+T18,per_seed,6,2026,,92.77
+T18,per_seed,6,2026,Spatial IoU,78.08
+T18,per_seed,6,2026,,75.60
+T18,per_seed,6,2026,Best,33
+T18,per_seed,7,Mean,,Mean
+T18,per_seed,7,Mean,Avg. AP,90.88
+T18,per_seed,7,Mean,,86.27
+T18,per_seed,7,Mean,Macro-F1,94.73
+T18,per_seed,7,Mean,,91.82
+T18,per_seed,7,Mean,Spatial IoU,77.96
+T18,per_seed,7,Mean,,76.41
+T18,per_seed,7,Mean,Best,-
+T19,error_analysis,1,Short manipulation,Failure Category,Short manipulation
+T19,error_analysis,1,Short manipulation,Count,356
+T19,error_analysis,1,Short manipulation,Percentage,19.8
+T19,error_analysis,1,Short manipulation,Mean Confidence,0.69
+T19,error_analysis,2,Start-boundary error,Failure Category,Start-boundary error
+T19,error_analysis,2,Start-boundary error,Count,247
+T19,error_analysis,2,Start-boundary error,Percentage,13.7
+T19,error_analysis,2,Start-boundary error,Mean Confidence,0.73
+T19,error_analysis,3,End-boundary error,Failure Category,End-boundary error
+T19,error_analysis,3,End-boundary error,Count,224
+T19,error_analysis,3,End-boundary error,Percentage,12.4
+T19,error_analysis,3,End-boundary error,Mean Confidence,0.74
+T19,error_analysis,4,Audio-only confusion,Failure Category,Audio-only confusion
+T19,error_analysis,4,Audio-only confusion,Count,183
+T19,error_analysis,4,Audio-only confusion,Percentage,10.2
+T19,error_analysis,4,Audio-only confusion,Mean Confidence,0.71
+T19,error_analysis,5,Visual-only confusion,Failure Category,Visual-only confusion
+T19,error_analysis,5,Visual-only confusion,Count,121
+T19,error_analysis,5,Visual-only confusion,Percentage,6.7
+T19,error_analysis,5,Visual-only confusion,Mean Confidence,0.76
+T19,error_analysis,6,Audio-Visual confusion,Failure Category,Audio-Visual confusion
+T19,error_analysis,6,Audio-Visual confusion,Count,168
+T19,error_analysis,6,Audio-Visual confusion,Percentage,9.3
+T19,error_analysis,6,Audio-Visual confusion,Mean Confidence,0.74
+T19,error_analysis,7,Incorrect modality attribution,Failure Category,Incorrect modality attribution
+T19,error_analysis,7,Incorrect modality attribution,Count,152
+T19,error_analysis,7,Incorrect modality attribution,Percentage,8.4
+T19,error_analysis,7,Incorrect modality attribution,Mean Confidence,0.70
+T19,error_analysis,8,Poor spatial localization,Failure Category,Poor spatial localization
+T19,error_analysis,8,Poor spatial localization,Count,205
+T19,error_analysis,8,Poor spatial localization,Percentage,11.4
+T19,error_analysis,8,Poor spatial localization,Mean Confidence,0.66
+T19,error_analysis,9,Heavy compression,Failure Category,Heavy compression
+T19,error_analysis,9,Heavy compression,Count,74
+T19,error_analysis,9,Heavy compression,Percentage,4.1
+T19,error_analysis,9,Heavy compression,Mean Confidence,0.63
+T19,error_analysis,10,Low resolution,Failure Category,Low resolution
+T19,error_analysis,10,Low resolution,Count,49
+T19,error_analysis,10,Low resolution,Percentage,2.7
+T19,error_analysis,10,Low resolution,Mean Confidence,0.67
+T19,error_analysis,11,Background audio noise,Failure Category,Background audio noise
+T19,error_analysis,11,Background audio noise,Count,33
+T19,error_analysis,11,Background audio noise,Percentage,1.8
+T19,error_analysis,11,Background audio noise,Mean Confidence,0.68
+T19,error_analysis,12,A/V desynchronization,Failure Category,A/V desynchronization
+T19,error_analysis,12,A/V desynchronization,Count,39
+T19,error_analysis,12,A/V desynchronization,Percentage,2.2
+T19,error_analysis,12,A/V desynchronization,Mean Confidence,0.61
+T20,discussion_comparison,1,Temporal Localization,Method Family,Temporal Localization
+T20,discussion_comparison,1,Temporal Localization,Method,CLFormer
+T20,discussion_comparison,1,Temporal Localization,Dataset,LAV-DF
+T20,discussion_comparison,1,Temporal Localization,Primary Result,"AP@0.50/0.75/0.95: 99.33/97.43/70.07; Avg. AP =88.94, Avg. AR =96.85"
+T20,discussion_comparison,1,Temporal Localization,Additional Result,CHAV-DF→LAV-DF: AP@0.50 =57.68
+T20,discussion_comparison,2,,Method,ERF-BA-TFD+ (published)
+T20,discussion_comparison,2,,Dataset,LAV-DF / DDL-AV
+T20,discussion_comparison,2,,Primary Result,AP@0.50/0.75/0.95: 96.30/84.98/4.46
+T20,discussion_comparison,2,,Additional Result,DDL-AV training: AP@0.50/0.75/0.95 =52.28/38.84/5.14
+T20,discussion_comparison,3,,Method,CCFormer
+T20,discussion_comparison,3,,Dataset,LAV-DF
+T20,discussion_comparison,3,,Primary Result,AP@0.50/0.75/0.95: 96.30/84.96/46.82; Avg. AP =76.03
+T20,discussion_comparison,3,,Additional Result,Avg. AR =90.11; inference =23.4 ms/video
+T20,discussion_comparison,4,Audio-Visual Detection,Method Family,Audio-Visual Detection
+T20,discussion_comparison,4,Audio-Visual Detection,Method,AVSFF
+T20,discussion_comparison,4,Audio-Visual Detection,Dataset,LAV-DF
+T20,discussion_comparison,4,Audio-Visual Detection,Primary Result,"Accuracy =97.86, F1 =97.60"
+T20,discussion_comparison,4,Audio-Visual Detection,Additional Result,FakeAVCeleb accuracy =99.73; AV-Deepfake1M =97.60
+T20,discussion_comparison,5,,Method,Local-Global + Diffusion
+T20,discussion_comparison,5,,Dataset,LAV-DF
+T20,discussion_comparison,5,,Primary Result,"Accuracy =98.12, F1 =98.21"
+T20,discussion_comparison,5,,Additional Result,FakeAVCeleb accuracy =99.87; AV-Deepfake1M =98.25
+T20,discussion_comparison,6,,Method,AVTENet_ff
+T20,discussion_comparison,6,,Dataset,FakeAVCeleb
+T20,discussion_comparison,6,,Primary Result,Testset-I: Accuracy/F1 =96/96
+T20,discussion_comparison,6,,Additional Result,Testset-II: Accuracy/F1 =99/99
+T20,discussion_comparison,7,,Method,CMALDD-PTAF
+T20,discussion_comparison,7,,Dataset,FakeAVCeleb
+T20,discussion_comparison,7,,Primary Result,"Accuracy =98.90, AUC =99.60"
+T20,discussion_comparison,7,,Additional Result,AUC improvement =0.57 pp over NPVForensics
+T20,discussion_comparison,8,Structured / Cross-Domain,Method Family,Structured / Cross-Domain
+T20,discussion_comparison,8,Structured / Cross-Domain,Method,AMID
+T20,discussion_comparison,8,Structured / Cross-Domain,Dataset,FakeAVCeleb
+T20,discussion_comparison,8,Structured / Cross-Domain,Primary Result,Binary accuracy =96.40; four-class accuracy =87.65
+T20,discussion_comparison,8,Structured / Cross-Domain,Additional Result,"Models temporal, spatial and semantic audio-visual interactions"
+T20,discussion_comparison,9,,Method,AVSCNet
+T20,discussion_comparison,9,,Dataset,FakeAVCeleb
+T20,discussion_comparison,9,,Primary Result,AUC =98.30
+T20,discussion_comparison,9,,Additional Result,"Cross-dataset AUC: DeepfakeTIMIT =99.11, LAV-DF =86.97, MAVOS-DD =67.23"
+T20,discussion_comparison,10,Proposed,Method Family,Proposed
+T20,discussion_comparison,10,Proposed,Method,Proposed framework
+T20,discussion_comparison,10,Proposed,Dataset,LAV-DF
+T20,discussion_comparison,10,Proposed,Primary Result,"AP@0.50/0.75/0.95: 99.41/97.86/75.36; Avg. AP =90.88, Avg. AR =97.21"
+T20,discussion_comparison,10,Proposed,Additional Result,"Modality Acc. =94.76, Macro-F1 =94.80; IoU =78.10, Dice =87.70; Boundary error =0.082 s"
+T21,shortcuts,1,Prior-only baseline (no content),Setting,Prior-only baseline (no content)
+T21,shortcuts,1,Prior-only baseline (no content),Avg. AP,3.41
+T21,shortcuts,1,Prior-only baseline (no content),Macro-F1,25.13
+T21,shortcuts,2,Audio-energy baseline,Setting,Audio-energy baseline
+T21,shortcuts,2,Audio-energy baseline,Avg. AP,11.86
+T21,shortcuts,2,Audio-energy baseline,Macro-F1,31.47
+T21,shortcuts,3,"Proposed, original test videos",Setting,"Proposed, original test videos"
+T21,shortcuts,3,"Proposed, original test videos",Avg. AP,90.88
+T21,shortcuts,3,"Proposed, original test videos",Macro-F1,94.80
+T21,shortcuts,4,"Proposed, uniformly re-encoded test videos",Setting,"Proposed, uniformly re-encoded test videos"
+T21,shortcuts,4,"Proposed, uniformly re-encoded test videos",Avg. AP,89.81
+T21,shortcuts,4,"Proposed, uniformly re-encoded test videos",Macro-F1,93.97

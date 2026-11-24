@@ -1,0 +1,13 @@
+﻿true → predicted,percent_of_true_class
+Audio-Visual → Audio-only,2.94
+Audio-only → Audio-Visual,2.89
+Audio-only → Visual-only,2.32
+Visual-only → Audio-only,2.09
+Audio-only → Real,2.08
+Real → Audio-Visual,1.91
+Audio-Visual → Real,1.84
+Real → Audio-only,1.65
+Visual-only → Real,1.05
+Audio-Visual → Visual-only,1.04
+Visual-only → Audio-Visual,0.95
+Real → Visual-only,0.33

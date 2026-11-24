@@ -1,0 +1,3 @@
+﻿variable,N,mean_s,sd_s,median_s,q1_s,q3_s,min_s,max_s
+Complete-video duration,1440,8.657,3.926,7.424,5.44,11.072,3.264,19.968
+Manipulated-segment duration,99870,0.742,0.4,0.694,0.464,0.904,0.164,3.098

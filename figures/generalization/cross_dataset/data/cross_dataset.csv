@@ -1,0 +1,6 @@
+﻿metric,dataset,percent
+Temporal Avg. AP,LAV-DF (in-domain test),90.88
+Temporal Avg. AP,FakeAVCeleb (whole-clip events),84.46
+Temporal Avg. AP,AV-Deepfake1M (validation split),46.04
+Spatial IoU,LAV-DF (proxy masks),78.1
+Spatial IoU,FaceForensics++ (exact masks),73.92

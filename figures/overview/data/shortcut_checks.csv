@@ -1,0 +1,5 @@
+﻿Setting,Avg. AP,Macro-F1
+Prior-only baseline (no content),3.41,25.13
+Audio-energy baseline,11.86,31.47
+"Proposed, original test videos",90.88,94.80
+"Proposed, uniformly re-encoded test videos",89.81,93.97

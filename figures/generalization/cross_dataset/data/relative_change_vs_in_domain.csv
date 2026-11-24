@@ -1,0 +1,4 @@
+﻿dataset,relative_change_percent
+FakeAVCeleb (whole-clip events),-7.06
+AV-Deepfake1M (validation split),-49.34
+FaceForensics++ (exact masks),-5.35

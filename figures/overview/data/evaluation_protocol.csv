@@ -1,0 +1,11 @@
+﻿Evaluation,Metrics / Procedure,Data
+Temporal localization,"Average AP, AP@tIoU, Average AR, boundary error",Primary test set
+Modality identification,"Precision, recall, Macro-F1",Primary test set
+Spatial localization,"IoU, Dice",Primary test set (proxy masks); FF++ test split (exact masks)
+Spatial (annotated),"IoU, Dice vs. manual masks; inter-annotator agreement",Annotated test frames
+End-to-end tuple,"Tuple-AP, video-level tuple accuracy (Eq. )",Primary test set
+Ablation,Metric difference,Validation/test set
+Robustness,Relative performance degradation,Perturbed samples
+Cross-dataset,Compatible task metrics,External datasets
+Statistics,"Mean, SD, 95% CI, significance test",Multiple seeds
+Efficiency,"Parameters, FLOPs, memory, latency",Fixed hardware

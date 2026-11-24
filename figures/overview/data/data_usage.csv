@@ -1,0 +1,3 @@
+﻿activity,data
+"Model selection, tuning, thresholds, loss configuration",training + validation
+"Final temporal, modality and spatial evaluation",held-out test

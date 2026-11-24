@@ -1,0 +1,9 @@
+
+name: avloc
+channels: [pytorch, conda-forge, defaults]
+dependencies:
+  - python=3.10
+  - ffmpeg
+  - pip
+  - pip:
+    - -r requirements.txt

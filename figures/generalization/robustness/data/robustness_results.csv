@@ -1,0 +1,13 @@
+﻿Perturbation,Severity,Avg. AP,Macro-F1,Spatial IoU,Relative Drop (%)
+None,Clean,90.88,94.80,78.10,0.00
+Video compression,CRF 23,89.96,94.08,77.42,1.01
+Video compression,CRF 32,87.82,92.94,75.86,3.37
+Video compression,CRF 40,84.43,90.38,72.91,7.10
+Resolution reduction,112×112,83.71,89.94,70.38,7.89
+Frame-rate reduction,10 fps,85.92,91.53,76.95,5.46
+Audio noise,20 dB,89.54,93.67,77.96,1.47
+Audio noise,0 dB,84.92,89.68,77.31,6.56
+Audio compression,32 kbps,87.33,92.04,77.68,3.91
+A/V offset,±160 ms,86.76,91.74,76.84,4.54
+A/V offset,±320 ms,82.48,88.51,75.12,9.24
+Combined degradation,All perturbations,74.83,83.92,66.73,17.66

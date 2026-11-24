@@ -1,0 +1,7 @@
+﻿Class,Precision,Recall,F1,Support
+Real,95.62,96.11,95.86,6976
+Audio-only,93.24,92.71,92.97,6351
+Visual-only,96.48,95.91,96.19,6423
+Audio-Visual,94.21,94.18,94.19,6350
+Macro Average,94.89,94.73,94.80,26100
+Weighted Average,94.91,94.76,94.83,26100

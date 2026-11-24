@@ -1,0 +1,11 @@
+﻿step,stage
+1,Dataset preparation and statistical profiling
+2,Baseline and state-of-the-art benchmarking
+3,Framework development
+4,Multi-task training and optimization
+5,Ablation and robustness analysis
+6,Cross-dataset evaluation
+7,Statistical validation
+8,Explainability
+9,Failure analysis
+10,Computational efficiency assessment

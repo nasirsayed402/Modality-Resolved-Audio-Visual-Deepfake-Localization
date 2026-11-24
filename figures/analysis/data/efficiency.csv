@@ -1,0 +1,6 @@
+﻿Model,Params (M),GFLOPs,Mem. (GB),Lat. (ms),Avg. AP
+Audio-only baseline,86.2,15.6,2.3,12.1,54.27
+Visual-only baseline,28.3,376.2,3.1,16.8,59.84
+Simple A/V Fusion,114.5,391.8,4.6,24.9,67.92
+Direct-concatenation ablation,128.7,652.8,5.4,31.7,86.27
+Proposed model,136.9,654.7,5.8,34.2,90.88

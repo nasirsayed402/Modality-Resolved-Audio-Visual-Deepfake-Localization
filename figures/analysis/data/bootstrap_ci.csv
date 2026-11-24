@@ -1,0 +1,6 @@
+﻿Metric,Estimate,95% bootstrap CI,p
+Average AP,90.88,90.41-91.33,<0.001
+Average AR,97.21,96.98-97.43,<0.001
+Macro-F1,94.80,94.53-95.06,<0.001
+Spatial IoU (proxy),78.10,77.84-78.36,<0.001
+Tuple-AP (τ_tIoU=τ_sIoU=0.50),88.93,88.42-89.41,<0.001

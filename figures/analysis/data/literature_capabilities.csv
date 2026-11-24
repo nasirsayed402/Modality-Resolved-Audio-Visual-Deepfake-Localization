@@ -1,0 +1,22 @@
+﻿Method,Audio,Visual,Temp. Loc.,Spatial Loc.,Modality ID,Main Output,Key Limitation
+D^2Fusion,no,yes,no,no,no,Dual-domain detection,"No temporal, spatial or modality localization."
+Multi-Definition,no,yes,no,no,no,Cross-definition detection,Limited to global classification.
+TTNet,no,yes,no,no,no,Landmark-guided detection,No temporal or spatial localization.
+TDSCL,no,yes,partial,no,no,Temporal video detection,No explicit interval localization.
+3DAD,no,yes,partial,no,no,3D spatio-temporal detection,No event or pixel-level localization.
+FRSTNet,no,yes,partial,no,no,Robust temporal detection,No explicit boundary estimation.
+DeepfakeCLIP,no,yes,no,no,no,Vision-language detection,No audio or localization output.
+ART-AVDF,yes,yes,no,no,partial,Articulatory A/V detection,No temporal or spatial localization.
+AVTENet,yes,yes,no,no,partial,Transformer A/V detection,Video-level prediction only.
+AV-Lip-Sync+,yes,yes,partial,no,partial,A/V synchronization detection,No explicit boundaries or masks.
+CMALDD-PTAF,yes,yes,no,no,partial,Cross-modal detection,No fine-grained localization.
+AMID,yes,yes,partial,partial,partial,Multi-dimensional A/V detection,No precise boundaries or masks.
+AVSCNet,yes,yes,partial,no,partial,Synchronization-based detection,No explicit temporal or spatial localization.
+Pred. Inter-Modal,yes,yes,partial,no,partial,Asynchrony-robust detection,Detection-oriented only.
+AV-TFD,yes,yes,yes,no,partial,Temporal forgery localization,No dense masks or explicit modality ID.
+CLFormer,yes,yes,yes,no,no,Cross-lingual temporal localization,No spatial masks or modality ID.
+CoDL,no,yes,yes,no,no,Frame-level localization,No audio or pixel-level masks.
+MLPN,no,yes,no,yes,no,Spatial mask localization,No audio or temporal localization.
+TCSN,no,yes,no,yes,no,Face-forgery localization,No audio or temporal events.
+MSCCNet,no,yes,no,yes,no,Pixel-level localization,No audio or temporal association.
+Proposed framework,yes,yes,yes,yes,yes,"Temporal, modality and spatial localization",Unified fine-grained forensic analysis.

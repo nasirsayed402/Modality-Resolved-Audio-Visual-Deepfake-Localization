@@ -1,0 +1,4 @@
+﻿split,videos,percent,identities
+Train,78703,57.74,91
+Validation,31501,23.11,31
+Test,26100,19.15,31

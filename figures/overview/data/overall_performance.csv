@@ -1,0 +1,7 @@
+﻿task,metric,percent
+Temporal,Avg. AP,90.88
+Temporal,Avg. AR,97.21
+Modality,Accuracy,94.76
+Modality,Macro-F1,94.8
+Spatial,IoU,78.1
+Spatial,Dice,87.7

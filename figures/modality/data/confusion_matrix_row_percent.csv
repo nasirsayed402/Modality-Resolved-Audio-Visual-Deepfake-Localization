@@ -1,0 +1,5 @@
+﻿true \ predicted,Real,Audio-only,Visual-only,Audio-Visual
+Real,96.11,1.65,0.33,1.91
+Audio-only,2.08,92.71,2.32,2.89
+Visual-only,1.05,2.09,95.91,0.95
+Audio-Visual,1.84,2.94,1.04,94.18

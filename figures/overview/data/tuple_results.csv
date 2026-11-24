@@ -1,0 +1,7 @@
+﻿Metric,Value (%)
+"Tuple-AP (τ_tIoU=0.50, τ_sIoU=0.50)",88.93
+"Tuple-AP (τ_tIoU=0.75, τ_sIoU=0.50)",87.42
+"Tuple-AP (τ_tIoU=0.50, τ_sIoU=0.75)",70.86
+"Video-level tuple accuracy (all 26,100 videos)",88.42
+Real / Audio-only / Visual-only / AV,96.11 / 88.36 / 86.02 / 82.47
+False-event rate on authentic videos,3.89

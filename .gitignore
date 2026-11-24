@@ -1,0 +1,7 @@
+# Author: nasir
+# Date: 2026-07-31 06:25:04
+feature_cache/
+checkpoints/
+__pycache__/
+*.pt
+*.npz

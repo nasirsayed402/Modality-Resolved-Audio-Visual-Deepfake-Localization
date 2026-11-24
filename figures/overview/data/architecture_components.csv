@@ -1,0 +1,9 @@
+﻿component,role
+Audio encoder,encodes the audio stream independently
+Visual encoder,encodes the visual stream independently
+Temporal alignment,aligns audio and visual sequences in time
+Temporal-change enhancement,adds first-order temporal differences of each stream
+Bidirectional cross-modal attention,audio-to-visual and visual-to-audio attention
+Temporal head,interval classification and boundary regression
+Modality head,real / audio-only / visual-only / audio-visual
+Spatial head,pixel-level manipulation mask

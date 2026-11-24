@@ -1,0 +1,4 @@
+﻿split,visual_only_masks,audio_visual_masks
+Train,19369,19149
+Validation,7752,7664
+Test,6423,6350

@@ -1,0 +1,13 @@
+﻿Failure Category,Count,Percentage,Mean Confidence
+Short manipulation,356,19.8,0.69
+Start-boundary error,247,13.7,0.73
+End-boundary error,224,12.4,0.74
+Audio-only confusion,183,10.2,0.71
+Visual-only confusion,121,6.7,0.76
+Audio-Visual confusion,168,9.3,0.74
+Incorrect modality attribution,152,8.4,0.70
+Poor spatial localization,205,11.4,0.66
+Heavy compression,74,4.1,0.63
+Low resolution,49,2.7,0.67
+Background audio noise,33,1.8,0.68
+A/V desynchronization,39,2.2,0.61

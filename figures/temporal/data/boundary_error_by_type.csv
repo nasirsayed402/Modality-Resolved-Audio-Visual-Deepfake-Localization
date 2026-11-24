@@ -1,0 +1,5 @@
+﻿manipulation_type,start_error_s,end_error_s,mean_error_s
+Audio-only,0.089,0.095,0.092
+Visual-only,0.069,0.075,0.072
+Audio-Visual,0.079,0.085,0.082
+Overall,0.079,0.085,0.082

@@ -1,0 +1,5 @@
+﻿Method,Proxy IoU,Annot. IoU,Annot. Dice,FF++ IoU
+Samples,"12,773","1,200","1,200",980
+Landmark-hull baseline,93.15,70.93,83.00,54.27
+Dataset-mean mask baseline,61.38,52.74,69.06,41.06
+Proposed framework,78.10,74.65,85.49,73.92
